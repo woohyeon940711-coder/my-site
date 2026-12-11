@@ -39,9 +39,10 @@ export default function ArticleDetailEn({ category, id }: Props) {
   const title = article.titleEn || article.title;
   const summary = article.summaryEn || article.summary;
 
-  const related = ARTICLES.filter(
-    (a) => a.category === category && a.id !== id
-  ).slice(0, 4);
+  const related = [
+    ...ARTICLES.filter((a) => article.relatedArticleIds?.includes(a.id) && a.id !== id),
+    ...ARTICLES.filter((a) => a.category === category && a.id !== id && !article.relatedArticleIds?.includes(a.id)),
+  ].slice(0, 4);
   const relatedLaw = LEGISLATIONS.find((law) => law.relatedArticleId === article.id);
 
   return (
