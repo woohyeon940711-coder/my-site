@@ -22,6 +22,7 @@ export interface Article {
   image?: string;
   source?: string;
   featured?: boolean;
+  relatedArticleIds?: number[];
 }
 
 export const CATEGORIES: { slug: Category; label: string; labelEn: string }[] = [
@@ -3644,7 +3645,28 @@ const ARTICLES_20261207: Article[] = [
   }
 ];
 
+// ── 2026-12-11 인사이트: 공공 대마 판매 모델 ──────────────────────────────────
+
+const ARTICLES_20261211: Article[] = [
+  {
+    id: 235,
+    title: "정부가 대마를 판다면? 미국의 공공 판매 구상과 캐나다·우루과이 사례",
+    titleEn: "Government-Controlled Cannabis Sales: U.S. Proposals and Models in Canada and Uruguay",
+    summary: "네츄럴 레볼루션의 12월 11일 해설은 미국의 공공 대마 판매 구상과 해외 제도를 비교한다. 노스캐롤라이나 주지사는 주류통제체계(ABC)를 본뜬 판매 모델에 호감을 표시했으며, 자문위원회는 12월 15일 권고안 표결을 예정하고 있다. 펜실베이니아 델로소 의원은 기존 주정부 주류 매장체계를 활용하는 2027년 회기 입법 구상에 공동발의를 요청했다. 두 미국 사례는 제안 단계다. 퀘벡의 SQDC 공공 소매와 우루과이의 정부 가격 통제·등록 약국 판매는 서로 다른 모델이며, 글은 판매 주체와 광고·접근성 규제의 차이를 살핀다.",
+    summaryEn: "Natural Revolution’s December 11 analysis compares U.S. proposals for government-controlled cannabis sales with overseas models. North Carolina’s governor favors an approach based on the state’s Alcoholic Beverage Control system, with an advisory council vote on recommendations scheduled for December 15. Pennsylvania Representative David Delloso seeks co-sponsors for a 2027-session proposal using the existing state-store system. Both U.S. examples remain proposals. The article contrasts Quebec’s SQDC public retail monopoly with Uruguay’s registered pharmacy sales and government-set prices, examining differences in retail control, advertising and access.",
+    category: "insight",
+    categoryLabel: "인사이트",
+    date: "2026-12-11",
+    country: "미국/캐나다/우루과이",
+    link: "https://natural-revolution.com/state-run-cannabis-stores/",
+    source: "Natural Revolution",
+    featured: false,
+    relatedArticleIds: [221],
+  },
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261211,
   ...ARTICLES_20261207,
   ...ARTICLES_20261109,
   ...ARTICLES_DOMESTIC,
