@@ -1,17 +1,11 @@
 import type { Metadata } from "next";
-import { Noto_Sans_KR } from "next/font/google";
+import "@fontsource-variable/noto-sans-kr";
 import "./globals.css";
 import HeaderWrapper from "@/components/HeaderWrapper";
 import Footer from "@/components/Footer";
 import { Analytics } from "@vercel/analytics/next";
 import { DocumentLanguage, JsonLd } from "@/components/SeoEnhancements";
 import { organizationJsonLd } from "@/lib/seo";
-
-const notoSansKR = Noto_Sans_KR({
-  variable: "--font-noto-sans-kr",
-  subsets: ["latin"],
-  weight: ["400", "500", "700", "900"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.cannabisinsight.kr"),
@@ -77,7 +71,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ko" className={`${notoSansKR.variable} h-full`}>
+    <html lang="ko" className="h-full">
       <body className="min-h-full flex flex-col bg-white font-[var(--font-noto-sans-kr)] antialiased">
         <DocumentLanguage />
         <JsonLd data={organizationJsonLd()} />
