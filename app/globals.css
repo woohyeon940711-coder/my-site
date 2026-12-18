@@ -3,6 +3,8 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  /* Self-hosted Noto Sans KR (@fontsource-variable/noto-sans-kr, imported in app/layout.tsx) */
+  --font-noto-sans-kr: "Noto Sans KR Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 body {
