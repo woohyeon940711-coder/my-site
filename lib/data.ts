@@ -4360,7 +4360,151 @@ const ARTICLES_20261218: Article[] = [
   }
 ];
 
+// ── 2026-12-19 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261219: Article[] = [
+  {
+    "id": 280,
+    "title": "美 상원, 2026 농업법 88대 9 통과 — 헴프 '총 THC 0.3%' 재정의, THC 제품 금지 구제는 빠져",
+    "titleEn": "U.S. Senate Passes 2026 Farm Bill 88-9 — Hemp Redefined at 0.3% Total THC, No Rescue for THC Products",
+    "summary": "미 상원이 12월 18일 '2026 농업·식량·국가안보법(Farm Bill)'을 88대 9로 통과시켰다. 하원은 전주에 376대 43으로 가결했다. 1,371쪽 법안 중 헴프 조항은 11쪽으로, 헴프를 THCA를 포함한 총 THC 0.3% 기준으로 재정의하고 DEA 등록 없는 USDA 검사 허용, 마약 전과자 10년 재배 금지 폐지 등 재배 농가 규제를 완화한다. 다만 12월 11일 발효된 연방 향정 헴프 제품 금지를 되돌리는 조항은 없으며, 클로버샤 의원의 헴프 가드레일법이나 주별 적용 제외를 허용하는 랜드 폴 의원 수정안도 반영되지 않았다. Marijuana Moment는 '고THC' 작물 과실 위반 기준(총 THC 1%) 문구가 거꾸로 작성된 것으로 보이는 오류도 지적했다. 대통령 서명 전 단계로 아직 발효되지 않았다.",
+    "summaryEn": "The U.S. Senate passed the Farm, Food, and National Security Act of 2026 by 88-9 on December 18, after the House approved it 376-43 the previous week. Its 11 pages on hemp, within a 1,371-page bill, redefine hemp on a 0.3% total THC basis including THCA, allow USDA testing without DEA lab registration and drop the 10-year growing ban for people with drug felonies. It does not reverse the federal ban on intoxicating hemp products that took effect December 11; neither Klobuchar's Hemp Guardrails Act nor Rand Paul's state opt-out amendment was included. Marijuana Moment also flagged an apparent drafting error that writes the 1% total THC negligent-violation protection backwards. The bill still awaits the president's signature and is not yet law.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://www.cannabisbusinesstimes.com/hemp/news/16582344/senate-passes-2026-farm-bill-without-rescue-plan-for-hemp-thc-products",
+    "source": "Cannabis Business Times, Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      241,
+      238
+    ]
+  },
+  {
+    "id": 281,
+    "title": "美 DC 항소법원 전원재판부, 의료용 대마 4개사의 DEA 공급망 규정 효력정지 요청 기각",
+    "titleEn": "Full D.C. Circuit Rejects Four Medical Cannabis Companies' Emergency Bid to Halt DEA Supply Chain Rules",
+    "summary": "미 연방 DC 순회항소법원 전원재판부가 12월 17일 서명 없는 명령으로, 12월 8일 3인 재판부의 효력정지 거부 결정을 재검토해 달라는 의료용 대마 기업 4곳의 요청을 기각했다. 신청 기업은 유타·애리조나·오클라호마·펜실베이니아의 Standard Wellness, Verde Americano, NW Confections OK, PennAlt Organics다. 애리조나 Verde는 월 약 60만 달러의 도매 매출이 위태롭고 직원 136명 중 70%를 감원할 수 있다고 밝혔으며, 다른 기업들도 1월 초 재고 소진·주 규제 기한을 호소해 왔다. 이번 결정은 효력정지 여부에 대한 것으로, DEA 규정의 적법성에 대한 본안 소송은 계속된다.",
+    "summaryEn": "In an unsigned order on December 17, the full U.S. Court of Appeals for the D.C. Circuit denied four medical cannabis companies' request to reconsider a three-judge panel's December 8 refusal to stay DEA supply-chain rules. The petitioners are Standard Wellness (Utah), Verde Americano (Arizona), NW Confections OK (Oklahoma) and PennAlt Organics (Pennsylvania). Verde says about $600,000 a month in wholesale sales is at risk and up to 70% of its 136 staff could be laid off, while others cite inventory running out and state deadlines in early January. The ruling concerns only the stay; the merits challenge to the DEA rules continues.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      268,
+      250
+    ]
+  },
+  {
+    "id": 282,
+    "title": "인디애나 법무장관, 연방 헴프 THC 금지 '집행 거부' 주지사 공개 비판 — 당내 경선 도전 시사",
+    "titleEn": "Indiana Attorney General Attacks Governor Over Non-Enforcement of Federal Hemp THC Ban, Hints at Primary Challenge",
+    "summary": "토드 로키타 인디애나 법무장관(공화)이 12월 16일 라디오 인터뷰에서 마이크 브라운 주지사(공화)가 연방 헴프 THC 금지를 집행하지 않는 주 주류담배위원회(ATC)를 두둔하고 있다며 \"아이들을 팔아넘기게 두지 않겠다\"고 비판했다. ATC는 앞서 지침에서 연방 헴프 정의의 집행은 연방정부 몫이라며 자체 단속을 하지 않겠다고 밝혔다. 로키타는 주지사 경선 도전 가능성에 대해 \"항상 열려 있다\"면서도 재선 출마 의사를 밝혔고, 자기 사무실이 매장에서 제품을 회수하고 있다고 말했다. 주지사 측은 위원회 권한이 현행 주법에 한정된다는 입장으로, 연방 금지의 주별 집행 여부는 주마다 엇갈리고 있다.",
+    "summaryEn": "Indiana Attorney General Todd Rokita (R) said in a December 16 radio interview that Gov. Mike Braun (R) is backing the state Alcohol and Tobacco Commission's decision not to enforce the federal hemp THC ban, vowing not to let the governor 'sell out our kids.' ATC guidance said enforcement of the federal hemp definition rests with the federal government. Rokita said a primary challenge is 'always on the table' while saying he intends to run for re-election, and that his office is pulling products from shelves. The governor's office says the commission's authority is limited to existing state law; state enforcement of the federal ban remains uneven.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/indiana-attorney-general-says-he-wont-let-governor-sell-out-our-kids-over-hemp-products-leaving-door-open-to-primary-challenge/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      238
+    ]
+  },
+  {
+    "id": 283,
+    "title": "버지니아 대마청, 성인용 시장 최종 규칙 승인 — 출범 시 소매점 163곳으로 축소, 2027년 7월 판매 개시",
+    "titleEn": "Virginia Approves Final Adult-Use Rules — Launch Retail Cap Cut to 163 Stores Ahead of July 2027 Sales",
+    "summary": "버지니아 대마통제청(CCA)이 12월 16일 성인용 대마 시장 최종 규칙을 승인했다. 출범 시 소매 허가 상한은 2025년 법이 허용한 350곳에서 163곳으로 줄었고, 나머지는 이후 라운드에서 나올 수 있다. 실내 3만5,000제곱피트 규모의 최대 재배 등급(Tier 5)은 초안 5건에서 3건으로 줄었고, 1차 신청에서 마이크로비즈니스 면허 15건이 배정된다. 기존 의료용 가공사 5곳은 1,000만 달러를 내고 겸용으로 전환할 수 있으나, DEA가 겸용 사업자의 등록을 거부해 온 점이 변수다. 규칙은 2월 확정 예정이며 신청 일정은 아직 정해지지 않았다.",
+    "summaryEn": "Virginia's Cannabis Control Authority approved final adult-use market rules on December 16. The launch cap on retail licenses falls to 163 from the 350 allowed under the 2025 law, with the rest possible in later rounds. The top indoor cultivation tier (35,000 sq ft) was cut from five draft permits to three, and 15 microbusiness licenses will be offered in the first round. The five existing medical processors can convert to dual use for $10 million, though DEA has rejected registration for dual-use operators. Sales are set to start July 1, 2027; the rules are to be finalized in February and application dates are not yet set.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-16",
+    "country": "미국",
+    "link": "https://mjbizdaily.com/news/fewer-cannabis-fewer-retailers-large-scale-cultivation-allowed-in-virginia-ahead-of-market-launch/619697/",
+    "source": "MJBizDaily",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      247,
+      120
+    ]
+  },
+  {
+    "id": 284,
+    "title": "노스캐롤라이나 차기 하원의장 \"대마 산업 모든 농민에 개방\" — 합법화 법안은 빨라야 내년 여름",
+    "titleEn": "Incoming North Carolina House Speaker Wants Cannabis Industry Open to All Farmers; Legalization Bill Next Summer at Earliest",
+    "summary": "노스캐롤라이나 하원의장 당선인 로버트 리브스(민주)가 성인용 대마 합법화 법안 통과는 빨라야 2027년 여름이 될 것이라고 밝혔다. 그는 대기업 농장이 아닌 모든 농민에게 열린 산업을 원한다며, 판매자를 제한하는 주류관리(ABC)식 주정부 운영 모델에는 반대 입장을 보였다. 이는 주지사 자문위원회가 최근 권고한 주정부 운영 소매 모델과 결이 다르다. 연방 헴프 THC 금지로 주 내 헴프 관련 일자리 최대 1만1,000개가 사라질 수 있다는 추산도 나왔다. 합법화에는 의회와 주지사의 입법이 필요하며 구체적 법안은 아직 없다.",
+    "summaryEn": "North Carolina House Speaker-elect Robert Reives (D) said the earliest a legalization bill could pass is summer 2027. He wants an industry open to all farmers rather than large corporate operations and opposes an ABC-style state-run model that limits vendors, diverging from the governor's advisory council recommendation for state-run stores. Economists estimate up to 11,000 hemp-related job losses in the state from the federal THC ban. Legalization requires action by lawmakers and the governor, and no specific bill exists yet.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/new-north-carolina-house-speaker-wants-marijuana-industry-open-to-all-farmers-saying-legalization-bill-could-come-next-summer/",
+    "source": "Marijuana Moment (NC Newsline)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      244
+    ]
+  },
+  {
+    "id": 285,
+    "title": "Tilray, 칼스버그 캐나다 사업 1억 캐나다달러에 인수 — 캐나다 4위 맥주업체로, 음료 매출 5억 달러 돌파 전망",
+    "titleEn": "Tilray to Buy Carlsberg's Canadian Business for C$100 Million, Becoming Canada's No. 4 Brewer",
+    "summary": "대마 기업 Tilray Brands가 12월 18일 칼스버그 그룹의 캐나다 사업을 1억 캐나다달러에 인수하는 본계약을 체결했다고 발표했다. 온타리오 양조·포장 시설과 Laker·Waterloo 브랜드를 넘겨받고, 칼스버그·투보그·크로넨버그 1664 블랑·서머스비 등을 캐나다에서 20년간 생산·판매할 라이선스를 확보한다. 대금은 일부 선지급하고 나머지는 3년에 걸쳐 나눠 내며, 회사는 향후 24개월 누적 EBITDA 약 3,000만 캐나다달러를 기대했다. 이로써 Tilray는 캐나다 4위 맥주업체가 되고 글로벌 음료 연매출이 5억 달러를 넘을 것으로 내다봤다. 거래 종결은 2027년 1분기 예정으로 규제 승인 등 조건이 남아 있다.",
+    "summaryEn": "Cannabis company Tilray Brands announced on December 18 a definitive agreement to buy Carlsberg Group's Canadian business for C$100 million. It takes over Ontario brewing and packaging operations and the Laker and Waterloo brands, plus a 20-year license to produce and sell Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby and others in Canada. Payment is partly upfront and partly deferred over three years, and Tilray expects about C$30 million in cumulative EBITDA over 24 months. It says it will become Canada's fourth-largest brewer, with global beverage revenue expected to exceed US$500 million annually. Closing is expected in Q1 2027, subject to regulatory approvals and customary conditions.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-18",
+    "country": "캐나다",
+    "link": "https://ir.tilray.com/news-releases/news-release-details/tilray-brands-acquire-carlsbergs-canadian-business-becoming",
+    "source": "Tilray Brands (GlobeNewswire)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+    "id": 286,
+    "title": "자폐 아동 12명 교차시험: CBD+저용량 THC+테르펜 조합, 과민성 31% 감소 — 프리프린트",
+    "titleEn": "Crossover Trial in Children With Autism: CBD Plus Low-Dose THC and Terpenes Cuts Irritability 31% — Preprint",
+    "summary": "예루살렘 샤레 체덱 의료센터 연구진이 4~10세 자폐 아동 16명(12명 완료)을 대상으로 한 무작위 이중맹검 교차시험 결과를 Preprints.org에 공개했다. 아이들은 CBD:THC 20:1+테르펜, 테르펜 없는 CBD+THC, THC 없는 CBD+테르펜 세 제형을 각 4주씩 복용했다. 전체 조합에서 사회적 반응성 척도가 평균 12.7% 개선되고 과민성은 31.3% 줄어 다른 두 제형(20.1%, 6.5%)보다 컸으며, 중등도 이상 이상반응은 없었다. 다만 표본이 작고 기간이 짧으며 위약군이 없는 동료심사 전 프리프린트여서 효과를 확정하기는 이르다.",
+    "summaryEn": "Researchers at Shaare Zedek Medical Center in Jerusalem posted on Preprints.org a randomized, double-blind crossover trial in 16 children aged 4-10 with autism, 12 of whom completed it. Each child took three formulations for four weeks: CBD:THC 20:1 with terpenes, CBD+THC without terpenes, and CBD+terpenes without THC. The full combination improved Social Responsiveness Scale scores by 12.7% on average and cut irritability by 31.3%, more than the other two formulations (20.1% and 6.5%), with no moderate or serious adverse events. The sample is small, the duration short and there was no placebo arm; it is a preprint not yet peer reviewed.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-17",
+    "country": "이스라엘",
+    "link": "https://themarijuanaherald.com/2026/12/clinical-trial-finds-cbd-combined-with-low-dose-thc-and-terpenes-may-improve-autism-symptoms-in-children/",
+    "source": "The Marijuana Herald, Preprints.org",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  },
+  {
+    "id": 287,
+    "title": "만성 대마 사용자, 소뇌-전전두엽 연결성 약화 — 45명 fMRI 단면 연구",
+    "titleEn": "Chronic Cannabis Users Show Weaker Cerebellar-Prefrontal Connectivity in 45-Person fMRI Study",
+    "summary": "미국 보이스타운 국립연구병원 연구진이 20~65세 성인 45명(만성 사용자 22명, 대조군 23명)의 휴지기 fMRI를 분석한 결과를 Psychopharmacology에 발표했다. 주 3회 이상 3년 넘게 대마를 사용한 그룹은 소뇌 Crus I·II 영역과 여러 전전두엽·측두엽 영역 사이의 기능적 연결이 대조군보다 약했다. 사용자 그룹에서 더 강하게 나타난 연결은 없었다. 다만 단면 연구로 인과관계를 알 수 없고 표본이 작으며, 인지 기능 검사도 하지 않아 실제 기능 저하와의 연관은 확인되지 않았다.",
+    "summaryEn": "Researchers at Boys Town National Research Hospital published in Psychopharmacology a resting-state fMRI analysis of 45 adults aged 20-65: 22 chronic cannabis users (three or more times a week for over three years) and 23 controls. Users showed weaker functional connectivity between cerebellar Crus I and II and several prefrontal and temporal regions, with no connections stronger in users. The cross-sectional design cannot show causation, the sample is small and no cognitive tests were done, so links to real-world function are unconfirmed.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/",
+    "source": "PsyPost, Psychopharmacology",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261219,
   ...ARTICLES_20261218,
   ...ARTICLES_20261217,
   ...ARTICLES_20261211,
