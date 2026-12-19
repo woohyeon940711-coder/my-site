@@ -4702,7 +4702,28 @@ const ARTICLES_20261220: Article[] = [
   }
 ];
 
+// ── 2026-12-20 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261220B: Article[] = [
+  {
+    "id": 300,
+    "title": "세계반도핑기구(WADA), 2027년부터 CBN·CBG 경기기간 금지 해제 — THC는 계속 금지, CBD 예외 유지",
+    "titleEn": "WADA removes CBN and CBG from its in-competition prohibited list from 2027; THC stays banned, CBD exemption kept",
+    "summary": "세계반도핑기구(WADA)의 2027년 금지목록에 따라 2027년 1월 1일부터 칸나비놀(CBN)과 칸나비게롤(CBG)이 경기기간 금지약물에서 빠진다. 기존 S8(칸나비노이드) 항목은 CBD만 예외로 두고 천연·합성 칸나비노이드를 통째로 금지했지만, 새 문구는 THC와 델타-9-THC 효과를 모방하는 반합성·합성 칸나비노이드만 금지 대상으로 규정한다. 델타-9·델타-8·델타-10-THC와 HHC는 계속 금지되며 CBD 예외는 유지된다. 2027년 금지목록은 9월 10일 WADA 집행위원회가 승인해 9월 21일 공개했다. 다만 식물 유래 CBD 제품에는 THC가 섞여 있을 수 있어 도핑 양성이 나올 위험은 여전하다는 영국반도핑기구(UKAD)의 경고도 함께 전해졌다. 이 내용은 CannaReporter·Cáñamo 보도 기준이며, WADA 원문은 직접 확인하지 못했다.",
+    "summaryEn": "Under WADA's 2027 Prohibited List, cannabinol (CBN) and cannabigerol (CBG) will no longer be prohibited in competition from Jan. 1, 2027. The S8 cannabinoids section previously banned natural and synthetic cannabinoids as a group with an exception only for CBD; the new wording covers only THC and semi-synthetic or synthetic cannabinoids that mimic delta-9-THC. Delta-9, delta-8 and delta-10 THC and HHC remain banned, and the CBD exemption stays. WADA's Executive Committee approved the list on Sept. 10 and published it on Sept. 21. UK Anti-Doping, as cited in the reports, warns that plant-derived CBD products can contain THC and still cause positive tests. This summary is based on CannaReporter and Cáñamo reports; the WADA text itself was not checked directly.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-11",
+    "country": "국제",
+    "link": "https://cannareporter.eu/en/2026/12/11/The-World-Anti-Doping-Agency-removes-CBN-and-CBG-from-the-list-of-prohibited-substances-starting-in-2027./",
+    "source": "CannaReporter, Cáñamo",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261220B,
   ...ARTICLES_20261220,
   ...ARTICLES_20261219,
   ...ARTICLES_20261218,
