@@ -4503,7 +4503,207 @@ const ARTICLES_20261219: Article[] = [
   }
 ];
 
+// ── 2026-12-20 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261220: Article[] = [
+  {
+    "id": 288,
+    "title": "DEA 행정법판사, 비의료용 대마 'Schedule I 유지' 권고 — 전면 Schedule III 재분류 제동",
+    "titleEn": "DEA judge recommends keeping non-medical marijuana in Schedule I, rejecting full rescheduling to Schedule III",
+    "summary": "DEA 수석 행정법판사 데릭 줄리어스는 12월 18일 106쪽 분량의 권고 결정에서 정부가 비의료용 대마를 Schedule III로 옮길 입증 책임을 다하지 못했다며 Schedule I 유지를 권고했다. 청문 기록에는 증인 14명, 증거 514건이 포함됐으며, 판사는 HHS의 2023년 분석이 주 의료용 대마 프로그램만 검토했다고 지적했다. 지난 4월 이뤄진 주 면허 의료용 대마의 Schedule III 재분류에는 영향이 없다. 권고는 구속력이 없으며, 당사자 이의제기 기간(20일)과 최소 25일이 지난 뒤 테런스 콜 DEA 청장이 최종 결정한다.",
+    "summaryEn": "On Dec. 18, DEA Chief Administrative Law Judge Derek Julius issued a 106-page recommendation finding the government failed to meet its burden to move non-medical marijuana to Schedule III, and recommended it stay in Schedule I. The record included 14 witnesses and 514 exhibits; the judge said HHS's 2023 review only looked at marijuana from state medical programs. April's reclassification of state-licensed medical marijuana to Schedule III is unaffected. The recommendation is non-binding: after a 20-day exceptions period and at least 25 more days, DEA Administrator Terrance Cole makes the final decision.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/",
+    "source": "Marijuana Moment, MJBizDaily",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      119,
+      289,
+      296
+    ]
+  },
+  {
+    "id": 289,
+    "title": "DEA 판사 권고에 미국 대마주 급락 — MSOS ETF 약 25%↓, 커러리프·트룰리브 20%대 하락",
+    "titleEn": "US cannabis stocks plunge after DEA judge's recommendation — MSOS ETF down about 25%",
+    "summary": "DEA 행정법판사의 Schedule I 유지 권고가 나온 12월 18일, 미국 대마 관련주가 일제히 급락했다. 미국 대마 ETF인 AdvisorShares Pure US Cannabis(MSOS)는 정규장에서 약 25% 떨어졌고, 커러리프(-24.5%)·트룰리브(-19.3%) 등 대형 MSO도 20% 안팎 하락했다. 업계 단체 NCIA 애덤 로젠버그 의장은 단기적 고통이 불가피하다고 말했다. 다만 권고는 구속력이 없고 DEA 최종 결정이 남아 있어, 주가 반응은 확정된 정책 변화가 아닌 불확실성에 대한 반응이다.",
+    "summaryEn": "US cannabis stocks fell sharply on Dec. 18 after a DEA administrative law judge recommended keeping non-medical marijuana in Schedule I. The AdvisorShares Pure US Cannabis ETF (MSOS) dropped about 25% in regular trading, with large MSOs such as Curaleaf (-24.5%) and Trulieve (-19.3%) down around 20%. NCIA chair Adam Rosenberg said there would be short-term pain. The recommendation is non-binding and a final DEA decision is pending, so the sell-off reflects uncertainty rather than a settled policy change.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://mjbizdaily.com/news/real-short-term-hardship-across-cannabis-industry-as-dea-judge-recommends-against-full-marijuana-rescheduling/619732/",
+    "source": "MJBizDaily, Investing.com",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    "relatedArticleIds": [
+      288
+    ]
+  },
+  {
+    "id": 290,
+    "title": "美 국세청, 재분류 후 280E 세제 지침 발표 — 의료용 대마 사업자 2026년 전체 공제 허용, 소급은 불가",
+    "titleEn": "IRS issues 280E guidance after rescheduling — medical cannabis businesses get relief for all of 2026, not past years",
+    "summary": "미 국세청(IRS)과 재무부는 12월 18일 고시(Notice 2027-6)를 발표하고, 의료용 대마 사업자가 재분류일(4월 28일)이 포함된 과세연도 전체를 Schedule III 적용 연도로 볼 수 있게 했다. 이에 따라 의료용 사업자는 2026년 한 해 동안 일반 사업경비를 공제받을 수 있다. 의료용·성인용 겸업 사업자는 2026 과세연도 말 또는 2027년 1월 31일 중 늦은 날까지 의료 사업을 분리하고 매출·원가를 판매 건별로 구분해야 한다. 과거 연도 소급 환급은 인정하지 않으며, 의견수렴은 2027년 3월 1일까지다.",
+    "summaryEn": "On Dec. 18, the IRS and Treasury issued Notice 2027-6, letting medical cannabis businesses treat the whole tax year that includes the April 28 rescheduling date as a Schedule III year, so they can deduct ordinary business expenses for all of 2026. Mixed medical and adult-use operators must separate their medical business by the later of the end of their 2026 tax year or Jan. 31, 2027, splitting receipts and cost of goods by sale. The notice gives no relief for prior years; comments are due March 1, 2027.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/irs-issues-marijuana-tax-guidance-under-rescheduling-giving-medical-businesses-relief-for-all-of-2026-but-not-past-years/",
+    "source": "Marijuana Moment, MJBizDaily",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      291
+    ]
+  },
+  {
+    "id": 291,
+    "title": "트룰리브, 2019년 세금 1,814만 달러 환급 소송 제기 — 280E 적용 위법 주장",
+    "titleEn": "Trulieve sues federal government for $18.14 million 2019 tax refund over Section 280E",
+    "summary": "미국 대형 MSO 트룰리브는 12월 17일 플로리다 북부 연방지법에 2019 과세연도 세금 1,814만 달러 환급을 요구하는 소송을 냈다. 국세청이 연방세법 280E 조항을 부당하게 적용했다는 주장이다. 트룰리브는 9월 30일 기준 미확정 세금부채 6억2,540만 달러를 공시했으며, 이 중 6억1,000만 달러가 280E 관련이다. 다음 날 나온 IRS 지침은 과거 연도 소급 구제를 명시적으로 배제해, 소송은 초기 단계로 결과를 예단하기 어렵다.",
+    "summaryEn": "On Dec. 17, Trulieve sued in the US District Court for the Northern District of Florida seeking an $18.14 million refund of 2019 taxes, arguing the IRS improperly applied Section 280E. The company disclosed $625.4 million in net uncertain tax liabilities as of Sept. 30, including $610 million tied to its 280E position. IRS guidance issued the next day explicitly excludes prior years; the case is at an early stage.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/trulieve-sues-federal-government-for-18-million-marijuana-tax-refund-as-irs-rules-out-retroactive-relief-for-prior-years",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    "relatedArticleIds": [
+      290
+    ]
+  },
+  {
+    "id": 292,
+    "title": "美 메디케어 헴프 프로그램, 2027년 6월부터 주 면허 의료용 대마로 확대",
+    "titleEn": "Medicare hemp program to cover state-licensed medical marijuana from June 1, 2027",
+    "summary": "미 메디케어·메디케이드서비스센터(CMS)는 12월 18일 LEAD ACO 모델의 '물질 접근 수혜자 참여 인센티브(BEI)'를 2027년 6월 1일부터 연방법에 부합하는 주 면허 의료용 대마 제품까지 넓힌다고 밝혔다. 헴프 BEI는 2027년 1월 1일 시작하며, 용기당 총 THC 0.4mg 이하의 새 연방 헴프 정의를 따른다. 의료기관은 환자 1인당 연 500달러까지 제품을 제공할 수 있고, 해당 제품이 합법인 주에서만 가능하다. 반대 단체의 소송이 항소심(D.C. 순회항소법원)에 계류 중이다.",
+    "summaryEn": "On Dec. 18, CMS said its Substance Access Beneficiary Engagement Incentive under the LEAD ACO model will cover CSA-compliant state-licensed medical marijuana from June 1, 2027. The hemp incentive starts Jan. 1, 2027, under the new federal hemp definition of 0.4 mg total THC per container. Providers may furnish up to $500 of products per patient per year, only where legal. An opponents' lawsuit is on appeal at the D.C. Circuit.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/",
+    "source": "Marijuana Moment, The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 293,
+    "title": "헴프업계, 연방 THC 금지 효력정지 재심리 신청 — 업체 762곳 중 48%가 폐업·폐업 예정",
+    "titleEn": "Hemp businesses ask judge to reconsider federal THC ban ruling; survey finds 48% closed or closing",
+    "summary": "텍사스 러벅의 소매업체 Smoke Scene Express 등 원고들은 12월 17일 텍사스 북부 연방지법에 연방 헴프 THC 금지 효력정지 기각 결정을 재고해 달라고 신청했다. 제임스 헨드릭스 판사는 앞서 긴급신청을 기각하면서도, FDA가 법이 요구한 칸나비노이드 목록을 공표하지 않았다는 주장은 승소 가능성이 있다고 시사했다. 원고 측이 제출한 Whitney Economics 조사(33개 주 762개 업체)에서는 11%가 이미 폐업, 36.8%가 폐업 중이거나 임박했다고 답했다. 법무부는 신청에 반대하고 있어 금지는 계속 시행 중이다.",
+    "summaryEn": "On Dec. 17, plaintiffs led by Lubbock retailer Smoke Scene Express asked a federal court in North Texas to reconsider its denial of an emergency stay of the federal hemp THC ban. Judge James Wesley Hendrix had signaled plaintiffs might win on the claim that FDA has not published required cannabinoid lists. A Whitney Economics survey of 762 businesses in 33 states filed with the motion found 11% closed and 36.8% closing or about to close. DOJ opposes the motion, and the ban remains in effect.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/hemp-businesses-ask-judge-to-reconsider-federal-thc-ban-ruling-releasing-emails-showing-agencies-giving-industry-a-bureaucratic-runaround/",
+    "source": "Marijuana Moment, The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 294,
+    "title": "뉴저지 주지사, 대마 산업 개혁법 S5076 서명 — 사업자 간 샘플링·유통기한 12개월로 연장",
+    "titleEn": "New Jersey governor signs sweeping cannabis reform bill S5076",
+    "summary": "미키 셰릴 뉴저지 주지사는 12월 17일 상원(38대 0)과 하원(55대 16)을 통과한 S5076에 서명했다. 법은 면허 사업자 간 제품 샘플링을 허용하고(월 대마 1온스·농축물 4g 한도), 기본 유통기한을 2027년 1월 1일부터 6개월에서 12개월로 늘린다. 소매점은 총매출의 10%까지 포장식품·무알코올 음료를 판매할 수 있게 됐다. 샘플링 세부 지침은 주 대마규제위원회(CRC)가 60일 안에 내놓아야 한다.",
+    "summaryEn": "New Jersey Gov. Mikie Sherrill signed S5076 on Dec. 17 after it passed the Senate 38-0 and the Assembly 55-16. The law allows B2B product sampling (monthly limits of 1 oz flower and 4 g concentrate) and extends the default expiration period from six to 12 months from Jan. 1, 2027. Retailers may sell packaged food and nonalcoholic drinks up to 10% of gross revenue. The CRC must issue sampling guidance within 60 days.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/new-jersey-governor-signs-sweeping-marijuana-reform-bill-into-law/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 295,
+    "title": "뉴욕주 최고법원, 합법화법으로 감경된 대마 유죄판결도 항소 가능 — 6대 1 판결",
+    "titleEn": "New York's highest court rules 6-1 that reduced marijuana convictions can be appealed",
+    "summary": "뉴욕주 항소법원(최고법원)은 12월 17일 6대 1로 2021년 합법화법에 따라 대마 유죄판결이 더 가벼운 죄로 대체된 사람도 별도 허가 없이 항소할 수 있다고 판결했다. 사건 당사자 케스턴 메이어스는 2017년 2급 소지죄로 유죄를 인정했고, 1심은 이를 5파운드 초과 소지 E급 중범죄로 대체했다. 다수의견은 앤서니 카나타로 판사가 썼다. 판결은 항소권만 인정한 것으로, 유죄 취소 여부는 항소부(제2부)가 다시 판단한다.",
+    "summaryEn": "On Dec. 17, New York's Court of Appeals ruled 6-1 that people whose marijuana convictions were replaced with lesser ones under the 2021 legalization law may appeal without first getting permission. Keston Mayers pleaded guilty in 2017 to second-degree possession, which a trial court replaced with a Class E felony for possessing more than five pounds. The ruling only recognizes the right to appeal; the Appellate Division, Second Department, will decide whether to vacate the conviction.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-17",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/new-yorks-highest-court-rules-people-have-right-to-appeal-reduced-marijuana-convictions-under-legalization-law/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 296,
+    "title": "브라운 인디애나 주지사 '2027년 의료용 대마법 통과되면 서명' — 아직 법안은 없어",
+    "titleEn": "Indiana governor says he'll sign medical marijuana bill if lawmakers pass it in 2027",
+    "summary": "마이크 브라운(공화) 인디애나 주지사는 12월 18일 라디오 인터뷰에서 2027년 회기에 의료용 대마 법안이 통과되면 서명하겠다고 밝혔다. 그는 인접 4개 주가 모두 의료용 프로그램을 운영하고 있다고 언급했지만, 성인용 합법화로 이어질 가능성에 대한 우려도 나타냈다. 공화당 마이크 보해섹 상원의원은 조제약국을 통한 의사 처방 방식의 법안을 준비 중이다. 인디애나는 포괄적 의료용 대마 제도가 없는 몇 안 되는 주로, 현재 발의·통과된 법안은 없다.",
+    "summaryEn": "Indiana Gov. Mike Braun (R) said in a Dec. 18 radio interview that he would sign a medical marijuana bill if one passes in the 2027 session. He noted all four neighboring states have medical programs but voiced concern it could lead to adult-use legalization. GOP Sen. Mike Bohacek is preparing a bill for physician prescriptions filled through compounding pharmacies. Indiana is one of few states without a comprehensive medical program, and no bill has yet passed.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/indiana-governor-says-hell-sign-medical-marijuana-legalization-bill-if-lawmakers-approve-it-in-2027/",
+    "source": "The Marijuana Herald, Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 297,
+    "title": "아칸소 의회, 의료용 대마 개정 규칙 최종 승인 — 전자 환자카드·원격진료·표준 경고 표시 도입",
+    "titleEn": "Arkansas lawmakers give final approval to revised medical marijuana rules",
+    "summary": "아칸소 주의회 입법위원회는 12월 18일 반대 없이 의료용 대마 개정 규칙을 담은 보고서를 승인했다. 개정안은 전자 환자 ID카드를 인정하고, 의료용 추천서 정의에 원격진료를 포함하며, 의사가 DEA 번호 대신 주 의사면허 번호를 기재하도록 했다. 라벨에는 표준 대마 기호와 독극물센터 번호를 넣어야 하고, 불법 양도 시 등록이 의무 취소된다. 보건부가 주 국무장관실에 제출한 뒤 통상 10일 후 시행된다.",
+    "summaryEn": "Arkansas' Legislative Council approved revised medical marijuana rules without opposition on Dec. 18. The changes recognize electronic patient ID cards, add telehealth to the certification definition and let physicians list their state license number instead of a DEA number. Labels must carry a standardized cannabis symbol and Poison Control number, and unlawful transfers trigger mandatory revocation. The rules generally take effect 10 days after the health department files them with the Secretary of State.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/arkansas-lawmakers-give-final-approval-to-revised-medical-marijuana-registration-testing-and-labeling-rules/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 298,
+    "title": "캐나다 10월 대마 매출 5억1,100만 캐나다달러 — 전년 대비 14% 증가 (잠정치)",
+    "titleEn": "Canada's October cannabis sales reach C$511 million, up 14% year over year (preliminary)",
+    "summary": "캐나다 통계청(StatCan) 잠정 집계에 따르면 2026년 10월 캐나다 전국 대마 소매 매출은 5억1,100만 캐나다달러로 전년 동월보다 14% 늘었다. 9월 매출은 소폭 하향 수정됐다. StratCann이 12월 19일 주간 브리핑에서 이를 전했다. 잠정치로 향후 수정될 수 있다.",
+    "summaryEn": "Preliminary Statistics Canada data show national cannabis retail sales of C$511 million in October 2026, up 14% from a year earlier, with September revised slightly lower, StratCann reported in its Dec. 19 weekly roundup. The figures are preliminary and may be revised.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-19",
+    "country": "캐나다",
+    "link": "https://stratcann.com/news/week-in-weed-december-19-2026/",
+    "source": "StratCann, Statistics Canada",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+    "id": 299,
+    "title": "암 생존자 523명 조사: 92%가 대마의 효능 1가지 이상 인정 — 의료진과 상담한 사용자는 51%뿐",
+    "titleEn": "Survey of 523 cancer survivors: 92% see at least one benefit of cannabis, but only 51% of users discussed it with a provider",
+    "summary": "오리건보건과학대 연구진이 국제학술지 Supportive Care in Cancer에 발표한 연구(미 국립암연구소 일부 지원)에서, 치료 종료 18개월 이내 암 생존자 523명 중 92%가 대마에 최소 1가지 효능이 있다고 답했다. 가장 많이 꼽힌 효능은 통증 완화였다. 사용자 중 의료진과 대마 사용을 상담한 비율은 51.1%에 그쳤고, 위험을 1가지 이상 인지한 비율은 사용자 66.8%, 비사용자 86.8%였다. 인식 조사로, 암 증상에 대한 실제 효과는 측정하지 않았다.",
+    "summaryEn": "In a study in Supportive Care in Cancer, partly funded by the National Cancer Institute, Oregon Health & Science University researchers found that 92% of 523 survivors who finished treatment within 18 months believed cannabis has at least one benefit, most often pain relief. Only 51.1% of users had discussed cannabis with a provider; 66.8% of users and 86.8% of nonusers named at least one risk. The study measured perceptions, not effectiveness for cancer symptoms.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-18",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/federally-funded-study-finds-92-of-cancer-survivors-surveyed-see-benefits-to-marijuana/",
+    "source": "The Marijuana Herald, Supportive Care in Cancer",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261220,
   ...ARTICLES_20261219,
   ...ARTICLES_20261218,
   ...ARTICLES_20261217,
@@ -4527,6 +4727,10 @@ export const ARTICLES: Article[] = [
 ].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
 export const BREAKING_NEWS = [
+  {
+    text: "속보: DEA 행정법판사, 비의료용 대마 'Schedule I 유지' 권고 — 전면 Schedule III 재분류 제동",
+    link: "/policy/288",
+  },
   {
     text: "국내 속보: 국회 복지위, '의료용 대마 국내 제조 허용' 마약류관리법 대안 의결 — 법사위·본회의 남아",
     link: "/domestic/236",
