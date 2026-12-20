@@ -4722,7 +4722,80 @@ const ARTICLES_20261220B: Article[] = [
   }
 ];
 
+// ── 2026-12-21 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261221: Article[] = [
+  {
+    "id": 301,
+    "title": "인디애나 공화당 상원의원, 주법상 대마 'Schedule III' 하향 법안 사전 발의 — 2027년 회기 대상",
+    "titleEn": "Indiana GOP senator prefiles bill to move marijuana to Schedule III under state law for 2027 session",
+    "summary": "인디애나주 마이크 보해첵(공화) 상원의원이 대마를 주 규제약물법상 Schedule I에서 Schedule III로 옮기는 법안을 2027년 회기용으로 사전 발의했다. THC 성분 자체는 Schedule I에 그대로 남고, 대마를 FDA 승인 합성 드로나비놀과 같은 등급에 두는 구조다. 주 입법서비스국 재정 분석은 체내 대마 성분이 있어도 취하지 않은 운전자에 대한 현행 항변을 없애는 조항 때문에 음주·약물운전(OWI) 유죄 판결이 늘 수 있다고 봤다. 사전 발의 단계로 아직 회기 심의 전이며, 통과 시 2027년 7월 1일 시행된다.",
+    "summaryEn": "Indiana Sen. Mike Bohacek (R) prefiled a bill for the 2027 session that would move marijuana from Schedule I to Schedule III under state law, alongside FDA-approved synthetic dronabinol, while THC itself stays in Schedule I. A Legislative Services Agency fiscal note says repealing the existing defense for non-impaired drivers with marijuana in their system could increase OWI convictions. The bill is only prefiled and has not been heard; if enacted it would take effect July 1, 2027.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-19",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/indiana-gop-senators-bill-would-move-marijuana-to-schedule-iii-under-state-law/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      296,
+      288
+    ]
+  },
+  {
+    "id": 302,
+    "title": "위스콘신 에버스 주지사, 사면 135건 단행 — 45건이 대마 관련, 취임 후 누적 2,653건",
+    "titleEn": "Wisconsin Gov. Evers grants 135 pardons, 45 involving marijuana — 2,653 since 2019",
+    "summary": "토니 에버스 위스콘신 주지사(민주)가 사면 135건을 단행했으며, 이 중 45건이 대마 관련 범죄라고 The Marijuana Herald가 주지사실 사면 기록을 분석해 보도했다. 2019년 취임 이후 누적 사면은 2,653건이다. 위스콘신 사면은 중범죄 유죄 판결로 잃은 일부 권리를 회복시키지만 전과 기록을 말소하지는 않는다. 위스콘신은 아직 성인용 대마가 불법이며, 2027년 회기 초 합법화를 점치는 의원 발언은 예측일 뿐 법안 진전은 아니다.",
+    "summaryEn": "Wisconsin Gov. Tony Evers (D) granted 135 pardons, 45 of them involving marijuana, according to The Marijuana Herald's review of the governor's pardon records, bringing his total since taking office in 2019 to 2,653. A pardon restores certain rights lost after a felony conviction but does not expunge the record. Adult-use cannabis remains illegal in Wisconsin; lawmakers' predictions of legalization early in the 2027 session are forecasts, not legislative action.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-19",
+    "country": "미국",
+    "link": "https://www.newsbreak.com/the-marijuana-herald-2222119/5080229623949-wisconsin-governor-grants-135-pardons-including-45-involving-marijuana",
+    "source": "The Marijuana Herald (NewsBreak)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 303,
+    "title": "뉴욕 감사관 \"지방정부 대마세 수입 9개월 5,260만 달러, 33.5% 증가\" — 배분 절차는 '혼선'",
+    "titleEn": "NY comptroller: local cannabis tax revenue hits $52.6M in nine months, up 33.5%, but distribution causes confusion",
+    "summary": "토머스 디나폴리 뉴욕주 감사관 보고서에 따르면 뉴욕 지방정부가 2026년 1~9월 받은 대마 지방세(소매가의 4%)는 5,260만 달러로 전년 동기보다 33.5% 늘었다. 뉴욕시 외 카운티는 세수의 25%를 갖고 나머지 75%를 30일 안에 관내 시·타운·빌리지에 배분해야 하는데, 이 과정에서 '불일치와 혼선'이 발생하고 있다고 지적했다. 보고서는 문제 해결에 입법 조치가 필요할 수 있다고 밝혔다. 감사관 보고서와 권고 단계로, 구체적 법안은 아직 나오지 않았다.",
+    "summaryEn": "A report by New York State Comptroller Thomas DiNapoli found local governments received $52.6 million from the 4% local cannabis tax in the first nine months of 2026, up 33.5% year over year. Counties outside NYC keep 25% and must pass the other 75% to municipalities within 30 days, a process the report says causes 'discrepancies and confusion.' It says a legislative remedy may be needed; this is a report and recommendation, with no bill yet.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-20",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/local-marijuana-tax-revenue-keeps-growing-in-new-york-but-distribution-process-causes-discrepancies-and-confusion-comptroller-says",
+    "source": "Marijuana Moment, 뉴욕주 감사관실",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 304,
+    "title": "유전체 연구: 대마 '사용'과 '사용장애'는 서로 다른 뇌 네트워크와 연관 — 88만여 명 GWAS 분석",
+    "titleEn": "Genetic study: cannabis use and cannabis use disorder linked to different brain networks — GWAS of ~886,000",
+    "summary": "예일대 연구팀이 Neuropsychopharmacology에 발표한 연구에서 평생 대마 사용(16만2,082명)과 대마 사용장애(환자 4만2,281명·대조군 84만3,744명) 유전체 데이터를 영국 바이오뱅크 3만3,224명의 뇌영상 형질 2,505개와 비교했다. 평생 사용은 기본모드네트워크(DMN) 활동 및 DMN-중앙실행네트워크 연결성과 유전적 상관을 보인 반면, 사용장애는 DMN-현저성네트워크 연결성 약화와 우측 시상방사 백질 특성과 연관됐다. 멘델 무작위분석에서는 뇌 특성이 대마 사용을 유발한다는 유의한 인과 효과는 나오지 않았다. 유럽계만 대상으로 한 유전적 상관 분석으로, 실제 사용자 뇌의 변화를 측정한 것이 아니며 저자들도 가설 생성 단계라고 밝혔다.",
+    "summaryEn": "A Yale-led study in Neuropsychopharmacology compared GWAS data on lifetime cannabis use (162,082 people) and cannabis use disorder (42,281 cases, 843,744 controls) with 2,505 brain-imaging traits from 33,224 UK Biobank participants. Lifetime use was genetically correlated with default-mode network activity and DMN–central executive connectivity, while use disorder was linked to weaker DMN–salience connectivity and right superior thalamic radiation white matter. Mendelian randomization found no significant brain-to-cannabis causal effects. The analysis covers European ancestry only, measures genetic overlap rather than brain changes in users, and the authors call it hypothesis-generating.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-19",
+    "country": "미국",
+    "link": "https://www.psypost.org/cannabis-use-and-cannabis-use-disorder-are-linked-to-separate-brain-networks-and-white-matter-wiring-genetic-study-suggests/",
+    "source": "PsyPost, Neuropsychopharmacology",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+    "relatedArticleIds": [
+      279
+    ]
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261221,
   ...ARTICLES_20261220B,
   ...ARTICLES_20261220,
   ...ARTICLES_20261219,
