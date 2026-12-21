@@ -4794,7 +4794,79 @@ const ARTICLES_20261221: Article[] = [
   }
 ];
 
+// ── 2026-12-22 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261222: Article[] = [
+  {
+    "id": 305,
+    "title": "뉴햄프셔, 2027년 성인용 대마 합법화 재도전 — 민주당 거부권 무력화 근접 의석, 연 4천만 달러 세수 법안 중심",
+    "titleEn": "New Hampshire Backers Eye 2027 Adult-Use Legalization as Democrats Near Veto-Proof Majorities; Bill Would Raise an Estimated $40 Million a Year",
+    "summary": "뉴햄프셔는 뉴잉글랜드에서 유일하게 성인용 대마가 금지된 주로, 2027년 회기를 앞두고 민주당이 거부권 무력화에 근접한 다수 의석을 확보했다. 논의의 중심이 될 법안은 하원 상무위원장을 맡을 제러드 설리번(민주) 의원안으로, 대마 판매에 객실·식사세를 적용해 연 약 4,000만 달러 세수를 예상하고 사업자 수 상한 없이 지방자치단체가 주민투표로 판매를 막을 수 있게 하며 공공장소 흡연은 금지한다. 상·하원 모두 과거 합법화안을 통과시킨 적이 있지만 강경 반대파인 켈리 에이욧 주지사가 최대 걸림돌이다. 기사는 법안 전망을 다룬 것으로, 아직 공식 발의나 표결 전 단계다.",
+    "summaryEn": "New Hampshire, the only New England state that still prohibits adult-use cannabis, heads into 2027 with Democrats holding near veto-proof majorities. The expected lead bill, from Rep. Jared Sullivan (D), incoming House Commerce chair, would apply the rooms and meals tax to cannabis sales (an estimated $40 million a year), set no cap on businesses, let towns bar sales by local vote and ban public smoking. Both chambers have passed legalization plans before, but Gov. Kelly Ayotte, a staunch opponent, remains the main obstacle. The report is an outlook; the bill has not yet been formally filed or voted on.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-21",
+    "country": "미국",
+    "link": "https://nhpr.org/nh-news/2026-12-21/legalized-marijuana-nh-newhampshire-say-cannabis",
+    "source": "NHPR",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 306,
+    "title": "세인트루시아 의회, 대마 사면법·의료용 대마·헴프 면허법 통과 — 기존 재배자 합법시장 편입 길 열려",
+    "titleEn": "Saint Lucia Parliament Passes Cannabis Amnesty and Medical Cannabis/Hemp Licensing Bills, Opening Path for Existing Growers",
+    "summary": "세인트루시아 하원은 12월 15일 대마 사면법안을 반대 없이 통과시켰고, 상원도 17일 이를 승인했다. 의료용 대마·산업용 헴프 면허 체계를 담은 규제물질(대마)법안도 양원을 모두 통과했다. 사면 기간이 관보로 선포되면 기존 재배·공급자는 과거 불법 행위를 인정하는 진술서 제출, 규제청(RSA) 검사 수용, 재배·판매 중단 등을 조건으로 사면증명서를 신청할 수 있고, 경찰에 신청이 통보되면 체포에서 보호된다. 다만 사면 기간은 아직 선포되지 않았고, 계류 중 기소는 검찰 판단, 기존 유죄는 헌법상 사면이 따로 필요하다.",
+    "summaryEn": "Saint Lucia's House of Assembly passed a Cannabis Amnesty Bill without dissent on December 15, and the Senate approved it on December 17. A Regulated Substances (Cannabis) Bill creating licences for medical cannabis and industrial hemp also cleared both chambers. Once an amnesty period is gazetted, existing growers and suppliers can apply for a certificate by admitting past illegality, accepting regulator (RSA) inspections and stopping planting or sales, with protection from arrest once police are notified. No amnesty period has been declared yet; pending charges still rest with prosecutors, and past convictions would need a constitutional pardon.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-17",
+    "country": "세인트루시아",
+    "link": "https://antigua.news/2026/12/17/saint-lucia-cannabis-amnesty-house-vote",
+    "source": "Antigua News; The Rio Times; HTS",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      275
+    ]
+  },
+  {
+    "id": 307,
+    "title": "나스닥 상장 IM Cannabis, 폴란드 군용 드론 유통사 SDI 지분 51% 인수 완료 — 약 327만 달러, 방산으로 사업 다각화",
+    "titleEn": "Nasdaq-Listed IM Cannabis Completes 51% Acquisition of Polish Tactical Drone Distributor SDI for About $3.27 Million",
+    "summary": "이스라엘·독일 의료용 대마 사업을 해온 나스닥 상장사 IM Cannabis(IMCC)가 폴란드 Space Defense Innovations(SDI) 지분 51% 인수를 12월 17일 완료했다고 21일 발표했다. 인수가는 독립 평가가치 약 640만 달러 기준 약 327만 달러로, 자사 보통주·사전납입 워런트와 연 12% 단리 무담보 매도인 대출(2년 내 상환)로 지급한다. IMC는 SDI에 최대 230만 유로 신용한도를 제공하고 이사회 과반 지명권을 갖는다. SDI 자회사 BlueAero는 BlueBird Aero Systems의 전술 무인기를 유럽에 재판매하며 폴란드 독점권을 보유하고 있다. 회사 보도자료 기반으로, 대마 사업과의 시너지나 실적 영향은 아직 확인되지 않았다.",
+    "summaryEn": "Nasdaq-listed IM Cannabis (IMCC), a medical cannabis company operating in Israel and Germany, announced on December 21 that it completed the acquisition of 51% of Poland's Space Defense Innovations (SDI) on December 17. The roughly $3.27 million price, based on an independent valuation of about $6.4 million, is paid in IMC shares, pre-funded warrants and an unsecured seller loan at 12% simple interest due within two years. IMC will provide SDI a credit line of up to EUR 2.3 million and may appoint a board majority. SDI's BlueAero resells BlueBird Aero Systems tactical drones in Europe with exclusive rights in Poland. The figures come from a company press release; any synergy with the cannabis business or earnings impact is unconfirmed.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-21",
+    "country": "이스라엘",
+    "link": "https://www.prnewswire.com/news-releases/im-cannabis-completes-acquisition-of-51-of-space-defense-innovations-for-approximately-us3-27-million-based-on-us6-4-million-valuation-sdi-operates-in-the-european-tactical-uas-market-302972740.html",
+    "source": "PR Newswire (IM Cannabis)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+    "id": 308,
+    "title": "맥길대 PET 연구: 대마 갈망 강할수록 뇌 효소 MAO-B 낮아 — 대마사용장애 치료 표적 가능성",
+    "titleEn": "McGill PET Study Links Stronger Cannabis Craving to Lower Brain MAO-B, a Possible Treatment Target for Cannabis Use Disorder",
+    "summary": "캐나다 맥길대 로미나 미즈라히 교수팀은 대마를 정기적으로 사용하는 성인 25명(대부분 대마사용장애 기준 충족)과 비사용자 19명의 뇌를 PET로 촬영해 효소 MAO-B 수치를 비교했다. 갈망이 강한 사람일수록 MAO-B가 낮았고, 첫 사용 연령이 어리고 최근 사용량이 많을수록 MAO-B 변화가 컸다. 연구는 American Journal of Psychiatry에 12월 8일 게재됐으며, 연구진은 승인된 치료제가 없는 대마사용장애의 새 치료 표적으로 MAO-B를 제시했다. 44명 규모의 단면 영상 연구로 인과관계나 치료 효과는 확인되지 않았다.",
+    "summaryEn": "A McGill University team led by Dr. Romina Mizrahi used PET imaging to measure the enzyme MAO-B in 25 adults who regularly use cannabis (most meeting criteria for cannabis use disorder) and 19 non-users. Stronger cravings were associated with lower MAO-B, and earlier age of first use and heavier recent use were linked to larger MAO-B changes. Published December 8 in The American Journal of Psychiatry, the study proposes MAO-B as a treatment target for cannabis use disorder, which has no approved medication. It is a 44-person cross-sectional imaging study and does not establish causation or any treatment effect.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-16",
+    "country": "캐나다",
+    "link": "https://scitechdaily.com/scientists-discover-a-promising-new-treatment-target-for-cannabis-use-disorder/",
+    "source": "McGill University; SciTechDaily; American Journal of Psychiatry",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+    "relatedArticleIds": [
+      304
+    ]
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261222,
   ...ARTICLES_20261221,
   ...ARTICLES_20261220B,
   ...ARTICLES_20261220,
