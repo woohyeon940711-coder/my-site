@@ -4865,7 +4865,93 @@ const ARTICLES_20261222: Article[] = [
   }
 ];
 
+// ── 2026-12-23 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261223: Article[] = [
+  {
+    "id": 309,
+    "title": "'의료용 대마 국내 제조 허용' 마약류관리법 개정안, 국회 법사위 통과 — 본회의만 남아",
+    "titleEn": "Korea's Narcotics Control Act amendment allowing domestic manufacture of medical cannabis drugs clears National Assembly Legislation and Judiciary Committee; only plenary vote remains",
+    "summary": "대마 유래 의료용 성분을 법률상 '대마'에서 분리해 향정신성의약품으로 관리하고 국내 제조를 허용하는 「마약류 관리에 관한 법률」 개정안(보건복지위 대안)이 국회 법제사법위원회를 통과했다고 뉴스1·마켓잉크가 12월 22일 보도했다. 원료용 대마는 식약처장이 정한 구역에서 허가받은 사업자만 재배할 수 있고 생산량과 이동 경로도 관리 대상이며, 기호용 대마 허용 내용은 없다. 이소영 중소벤처기업부 장관은 약 6조5,000억 원 규모로 거론되는 의료용 대마 시장 진출에 기대를 밝혔고, 경북 안동 헴프 규제자유특구(임시허가 기한 2027년 11월) 기업들이 수혜 대상으로 꼽힌다. 본회의 의결과 공포가 남아 있고, 시행 후에도 품목허가·임상 등 절차를 거쳐야 해 제품 출시까지는 시간이 걸린다.",
+    "summaryEn": "An amendment to Korea's Narcotics Control Act — the Health and Welfare Committee's consolidated bill — that separates medical cannabis-derived ingredients from the legal definition of 'cannabis', regulates them as psychotropic drugs and allows domestic manufacture has cleared the National Assembly's Legislation and Judiciary Committee, News1 and Market-ink reported on December 22. Raw-material cannabis could be grown only by licensed operators in zones set by the MFDS, with output and movement tracked; recreational use is not allowed. SMEs and Startups Minister Lee So-young said she hopes Korean firms can enter a medical cannabis market cited at about KRW 6.5 trillion, with companies in the Andong hemp regulation-free zone (temporary permit valid to November 2027) seen as beneficiaries. A plenary vote and promulgation remain, and product approvals and trials will still take time after the law takes effect.",
+    "category": "domestic",
+    "categoryLabel": "국내",
+    "date": "2026-12-22",
+    "country": "한국",
+    "link": "https://www.news1.kr/industry/sb-founded/6395154",
+    "source": "뉴스1, 마켓잉크",
+    "featured": true,
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80",
+    "relatedArticleIds": [
+      236,
+      123,
+      121
+    ]
+  },
+  {
+    "id": 310,
+    "title": "미시간 차기 상·하원 지도부, 대마 24% 도매세 인하 가능성 시사 — 법안은 아직 없어",
+    "titleEn": "Michigan's incoming House and Senate leaders open to rolling back 24% wholesale marijuana tax; no bill yet",
+    "summary": "미시간 차기 하원의장 란지브 푸리(민주)는 2025년 도로 재원 마련을 위해 도입된 대마 24% 도매세를 2028년 전에 낮출 수 있다고 말했고, 차기 상원 원내대표 대린 카밀레리(민주)는 '확약은 없다'며 전면 폐지가 아닌 '조정'에 열려 있다고 밝혔다. 이 세금은 연 4억2,000만 달러 세수를 예상하고 도입됐으며 기존 10% 소비세와 6% 판매세 위에 부과된다. 1월 1일 취임하는 조슬린 벤슨 주지사 당선인은 공개 입장을 내지 않았다. 지도부 발언 단계로 아직 관련 법안은 없으며, 공화당의 폐지·유예 법안과 업계 소송이 별도로 계류 중이다.",
+    "summaryEn": "Michigan's incoming House Speaker Ranjeev Puri (D) said the 24% wholesale marijuana tax, enacted in 2025 to fund roads, could be reduced before 2028, while Senate Majority Leader-elect Darrin Camilleri (D) said there are 'no hard commitments' but he is open to 'tweaks' rather than full repeal. The tax was projected to raise $420 million a year and sits on top of a 10% excise and 6% sales tax. Gov.-elect Jocelyn Benson, who takes office January 1, has not taken a public position. These are leaders' remarks only; no bill exists yet, while Republican repeal/suspension bills and industry lawsuits are pending.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-21",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/new-michigan-house-and-senate-leaders-are-open-to-rolling-back-marijuana-tax-increase/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 311,
+    "title": "플로리다 활동가들, 2028년 성인용 대마 합법화 주민발의 추가 제출 — 소지 한도 3온스로 상향, 공공장소 흡연 금지 삭제",
+    "titleEn": "Florida activists file another 2028 legalization initiative with a 3-ounce possession limit and fewer restrictions",
+    "summary": "'Let Florida Vote III' 위원회(위원장 잭 휘트슨)가 2028년 투표를 겨냥한 성인용 대마 합법화 주민발의안을 제출했으며, 주 재정영향평가회의로 넘겨졌다. 소지 한도를 기존안의 2온스에서 3온스(농축물 5g 이하 포함)로 늘리고 공공장소 흡연 금지와 의무적 사업자 면허 조항을 뺐으며, 유권자 승인 6개월 뒤 시행된다. 이로써 2028년 합법화 발의안은 휘트슨 측 3건과 Smart & Safe Florida 1건 등 4건이 됐다. 투표 회부에는 유효 서명 88만62건이 필요하고, 차기 주지사 바이런 도널즈(공화)는 기호용 합법화에 반대 입장이다.",
+    "summaryEn": "The Let Florida Vote III committee, chaired by Zack Whitson, filed a 2028 adult-use legalization initiative that has been sent to the state's Financial Impact Estimating Conference. It raises the possession limit from 2 ounces in earlier versions to 3 ounces (including up to 5 g of concentrates), drops the public smoking ban and mandatory business licensing, and would take effect six months after voter approval. Four 2028 legalization measures are now pending — three from Whitson-chaired committees and one from Smart & Safe Florida. Ballot placement requires 880,062 valid signatures, and incoming Gov. Byron Donalds (R) opposes recreational legalization.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-21",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/florida-activists-file-another-marijuana-legalization-ballot-initiative-with-a-higher-possession-limit-and-fewer-restrictions-than-earlier-versions/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 312,
+    "title": "네브래스카 주지사, 의료용 대마 사업자 수수료 규칙 승인 — 면허당 연 최소 3만1천 달러, 판매점 면허는 미정",
+    "titleEn": "Nebraska governor approves medical cannabis business fees — at least $31,000 a year per license; dispensary licensing still pending",
+    "summary": "짐 필렌 네브래스카 주지사(공화)가 주 의료용 대마위원회의 개정 규칙을 승인했으며, 앞서 마이크 힐거스 법무장관이 합헌성을 확인했다. 규칙에 따라 신청 수수료 5,000달러, 연 1만3,000달러의 재배·판매 추적(seed-to-sale) 수수료가 부과되고 모든 면허 유형은 연 최소 3만1,000달러를 내야 한다. 제품 제조 면허 신청은 12월 14일 마감됐고 2027년 초 재개될 예정이다(최대 4곳). 판매점·제조업체 면허 발급은 여전히 미정으로, 위원회는 2027년 1월 19일 회의를 연다.",
+    "summaryEn": "Nebraska Gov. Jim Pillen (R) approved the Medical Cannabis Commission's amended rules after Attorney General Mike Hilgers signed off on their constitutionality. The rules set a $5,000 application fee and a $13,000 annual seed-to-sale tracking fee, with every license type paying at least $31,000 a year. Product-manufacturer applications closed December 14 and are expected to reopen in early 2027 (up to four licensees). Dispensary and manufacturer licensing remains pending; the commission next meets January 19, 2027.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-21",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/nebraska-governor-approves-new-medical-marijuana-business-fees-but-action-on-dispensary-licensing-remains-pending/",
+    "source": "Marijuana Moment, Nebraska Examiner",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 313,
+    "title": "테네시 의료용 대마위원회, '약사 주도·흡연형 제외' 의료용 프로그램 최종 권고 — 2027년 의회로",
+    "titleEn": "Tennessee commission finalizes recommendation for a pharmacist-led medical cannabis program without smokable products",
+    "summary": "테네시주 의료용 대마위원회가 12월 회의에서 약사가 주도하고 흡연형 제품은 허용하지 않는 의료용 대마 프로그램을 권고안으로 확정했다. 10월 초안의 대상 질환은 알츠하이머, ALS, 암, 크론병, 뇌전증, 다발성경화증, 파킨슨병, HIV/AIDS, 겸상적혈구병이다. 권고안은 2027년 회기 시작에 맞춰 주의회에 제출되며, 페럴 헤일 상원의원(공화)은 제출 후 자신의 법안을 논의하겠다고 밝혔다. 권고 단계로 아직 법안은 없고, 주 수사국(TBI)은 의료용 프로그램에 반대하고 있다.",
+    "summaryEn": "Tennessee's Medical Cannabis Commission finalized at its December meeting a recommendation for a pharmacist-driven medical cannabis program with no smokable products. Qualifying conditions in its October draft include Alzheimer's, ALS, cancer, Crohn's, epilepsy, MS, Parkinson's, HIV/AIDS and sickle cell disease. The recommendations go to the General Assembly at the start of the 2027 session, and Sen. Ferrell Haile (R) said he would discuss his legislation once they are formally sent. It is a recommendation only — no bill exists yet — and the Tennessee Bureau of Investigation opposes a medical program.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-21",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/tennessee-government-commission-recommends-lawmakers-adopt-pharmacist-led-medical-marijuana-program-without-smokable-products/",
+    "source": "Marijuana Moment, Tennessee Lookout",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261223,
   ...ARTICLES_20261222,
   ...ARTICLES_20261221,
   ...ARTICLES_20261220B,
@@ -4893,6 +4979,10 @@ export const ARTICLES: Article[] = [
 ].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
 export const BREAKING_NEWS = [
+  {
+    text: "국내 속보: '의료용 대마 국내 제조 허용' 마약류관리법 개정안, 국회 법사위 통과 — 본회의만 남아",
+    link: "/domestic/309",
+  },
   {
     text: "속보: DEA 행정법판사, 비의료용 대마 'Schedule I 유지' 권고 — 전면 Schedule III 재분류 제동",
     link: "/policy/288",
