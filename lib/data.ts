@@ -4950,7 +4950,113 @@ const ARTICLES_20261223: Article[] = [
   }
 ];
 
+// ── 2026-12-24 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261224: Article[] = [
+  {
+    "id": 314,
+    "title": "국소 CBD, 당뇨병성 신경병증 통증 감소 — 3중맹검 무작위 시험서 위약 대비 16.5점 낮아",
+    "titleEn": "Topical CBD reduces diabetic neuropathic pain in triple-blind randomized trial — 16.5 points lower than placebo",
+    "summary": "스페인 마드리드 콤플루텐세대 연구진이 당뇨발·당뇨병성 말초신경병증 성인을 국소 CBD, CBD+요소 10%, 위약 3개군으로 나눠 30일간 하루 1회 바르게 한 3중맹검 무작위 위약대조 시험 결과를 Clinical Therapeutics에 발표했다. 기저치 보정 후 CBD 투여군의 신경병증 통증 척도(NPS) 점수는 위약군보다 평균 16.51점 낮았고, CBD+요소군은 피부 상태도 유의하게 개선됐다. 치료 관련 이상반응은 보고되지 않았다. 다만 완료자 23명의 소규모·단기 시험으로, 연구진도 예비 결과로 보고 있어 대규모 확증 시험이 필요하다.",
+    "summaryEn": "Researchers at Complutense University of Madrid published in Clinical Therapeutics a triple-blind, randomized, placebo-controlled trial in adults with diabetic foot and diabetic peripheral neuropathy, who applied topical CBD, CBD plus 10% urea, or placebo once daily for 30 days. After baseline adjustment, the CBD groups scored on average 16.51 points lower on the Neuropathic Pain Scale than placebo, and the CBD-plus-urea group also showed significant skin improvement. No treatment-related adverse events were reported. However, with only 23 completers and a short treatment period, the findings are preliminary and need confirmation in larger trials.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-22",
+    "country": "스페인",
+    "link": "https://themarijuanaherald.com/2026/12/clinical-trial-topical-cbd-pain-diabetes/",
+    "source": "The Marijuana Herald, Clinical Therapeutics",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+    "relatedArticleIds": [
+      200
+    ]
+  },
+  {
+    "id": 315,
+    "title": "호주 의료용 대마 시장, 2026년 9억9,100만 달러 전망 — 전년 대비 27% 성장 (Prohibition Partners)",
+    "titleEn": "Australia's medicinal cannabis market forecast to reach $991 million in 2026, up 27% (Prohibition Partners)",
+    "summary": "시장조사업체 Prohibition Partners는 호주 의료용 대마 시장이 '안정 성장 시나리오' 기준 2026년 9억9,100만 달러에 이를 것으로 전망했다. 이는 2025년 7억8,000만 달러 대비 27% 증가한 수치다. 2025년 말 규제당국의 단속 강화로 공급이 급감했다가 반등하는 흐름이라고 Cannabiz는 전했다. 다만 이는 업체 추정치이며 기사 본문 대부분이 유료로 공개돼 세부 산정 근거와 통화 기준은 확인되지 않았다.",
+    "summaryEn": "Market research firm Prohibition Partners forecasts Australia's medicinal cannabis market will reach $991 million in 2026 under a 'steady growth scenario', a 27% increase from $780 million in 2025. Cannabiz reports the rebound follows a sharp drop in supply amid regulatory enforcement in late 2025. However, this is a company estimate and most of the article is paywalled, so the detailed methodology and currency basis could not be confirmed.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-22",
+    "country": "호주",
+    "link": "https://www.cannabiz.com.au/australian-medicinal-cannabis-market-could-hit-1-billion-in-2026/",
+    "source": "Cannabiz, Prohibition Partners",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    "relatedArticleIds": [
+      195,
+      202
+    ]
+  },
+  {
+    "id": 316,
+    "title": "대마 단체, 美 법무부에 '맥주 대기업 담합' 조사 요청 — 헴프 THC 음료 경쟁 제한 의혹",
+    "titleEn": "Cannabis group asks DOJ to investigate whether beer giants colluded to limit competition from hemp THC drinks",
+    "summary": "대마 옹호단체 Save Our Relief가 12월 21일 미 법무부에 반독점 진정을 제출해, 안호이저-부시·몰슨쿠어스 등 주류업체들이 헴프 THC 음료와의 경쟁을 제한하기 위해 사적 합의를 했는지 조사해 달라고 요청했다. 단체는 2025년 11월 맥주협회 등 5개 주류단체가 의회에 서한을 보낸 지 8일 만에 헴프 금지 조항이 서명됐다는 점, 두 맥주사가 2023년 미국 맥주시장의 약 56%를 차지했다는 점, 헴프 음료 도매 판매가 133% 늘었다는 점을 근거로 들었다. 단체는 헴프업체 Cannovia 공동창업자들이 운영한다. 진정 단계로 법무부가 조사에 착수한 것은 아니며 위법 여부도 확인되지 않았다.",
+    "summaryEn": "Cannabis advocacy group Save Our Relief filed an antitrust complaint with the US Justice Department on December 21, asking it to investigate whether Anheuser-Busch, Molson Coors and other alcohol producers made private agreements to limit competition from hemp THC drinks. The group cites a November 2025 letter to Congress from the Beer Institute and four other alcohol groups, sent eight days before the hemp ban was signed, the two brewers' roughly 56% share of the US beer market in 2023, and a 133% rise in wholesale hemp-beverage sales. The group is run by co-founders of hemp company Cannovia. It is only a complaint: DOJ has not opened an investigation and no wrongdoing has been established.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-22",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/cannabis-group-asks-doj-to-investigate-if-beer-giants-made-private-agreements-to-limit-competition-from-thc-drinks/",
+    "source": "Marijuana Moment, Washington Post",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      238
+    ]
+  },
+  {
+    "id": 317,
+    "title": "美 CDC, 국민건강면접조사(NHIS)서 '대마 사용 이유' 세부 문항 삭제 계획 — 의료·기호 단일 문항으로",
+    "titleEn": "CDC plans to drop detailed questions on reasons for marijuana use from National Health Interview Survey",
+    "summary": "미 CDC 산하 국립보건통계센터(NCHS)가 12월 18일 백악관 예산관리국(OMB)에 제출한 34쪽 분량의 의견 회신 문서에 따르면, 국민건강면접조사(NHIS) 초안에 있던 통증·불안·메스꺼움·수면 등 대마 사용 이유별 문항을 '의료용·기호용·둘 다'를 묻는 단일 문항으로 대체할 계획이다. 빈도 응답의 '거의 매일' 선택지도 빠지며, 설문에는 'marijuana'와 'cannabis'를 함께 쓴다. CDC는 의견 3,748건을 받았고, 12월 14일부터 30일간 추가 의견수렴을 진행 중이다. 시행은 2028년 병행 조사를 거쳐 빨라야 2029년 1월이며, 문항은 아직 확정되지 않았다.",
+    "summaryEn": "According to a 34-page response-to-comments document the CDC's National Center for Health Statistics submitted to OMB on December 18, the agency plans to replace draft National Health Interview Survey questions on specific reasons for marijuana use — pain, anxiety, nausea, sleep and others — with a single question asking whether use is medical, recreational or both. The 'most days' frequency option will be dropped, and the survey will use both 'marijuana' and 'cannabis'. The CDC received 3,748 comments and opened a further 30-day comment period on December 14. Implementation is set for no earlier than January 2029 after a parallel study in 2028, and the questionnaire is not final.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-21",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/cdc-plans-to-drop-proposed-questions-about-marijuana-use-for-pain-anxiety-nausea-and-sleep-from-major-national-health-survey/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 318,
+    "title": "캔자스 상원의장 '의료용 대마 확대 의지 없다' — 합법화 지지 차기 주지사와 충돌 예고",
+    "titleEn": "Kansas Senate president says chamber has no 'appetite' for medical marijuana despite incoming governor's legalization push",
+    "summary": "타이 매스터슨 캔자스 상원의장(공화)은 캔자스시티스타에 '상원이 현재 의료용 대마 프로그램 확대에 의지가 없다고 본다'며 FDA 승인 칸나비노이드 의약품은 이미 처방으로 구할 수 있다고 밝혔다. 주지사 선거에서 매스터슨을 이긴 신디 홀셔 차기 주지사(민주)는 합법화를 지지하며 '길이 있다'는 입장이다. 차기 하원의장 유력 후보 블레이크 카펜터(공화)는 의료용은 찬성하지만 기호용은 반대하며, 상원 소수당 대표는 21표 확보가 불확실하다고 말했다. 포트헤이즈주립대 조사에선 의료용 찬성 65%, 기호용 찬성 58%였다. 의회는 1월 11일 개회하며 아직 제출된 법안은 없다.",
+    "summaryEn": "Kansas Senate President Ty Masterson (R) told The Kansas City Star he does not believe the Senate 'currently has an appetite' for an expanded medical marijuana program, noting FDA-approved cannabinoid medicines are already available by prescription. Governor-elect Cindy Holscher (D), who defeated Masterson and supports legalization, sees 'a path forward.' Presumptive House Speaker Blake Carpenter (R) favors medical cannabis but opposes adult use, and the Senate minority leader is unsure there are 21 votes. A Fort Hays State survey found 65% support for medical and 58% for recreational legalization. The legislature returns January 11, and no bill has been filed yet.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-22",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-says-despite-incoming-governors-legalization-push/",
+    "source": "Marijuana Moment, The Kansas City Star",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 319,
+    "title": "유타 HB 143, 의료용 대마 주간(州間) 수출입 허용 추진 — 연방법 변경 조건 없이 '의료 전용 주'와 협정",
+    "titleEn": "Utah HB 143 would let medical cannabis businesses import and export with other medical-only states, without waiting for federal change",
+    "summary": "유타주 제니퍼 데일리-프로보스트 하원의원(민주)이 2027년 회기용 HB 143을 제출했다. 법안은 주 특수제품면허위원회가 기호용 판매를 허용하지 않는 '의료용 대마 주'와 협정을 맺어 유타 의료용 면허 사업자가 수출입할 수 있게 하며, 공중보건 기준·추적 시스템·공동 단속 절차를 협정 조건으로 둔다. 다른 주의 유사 법과 달리 연방법 변경을 전제로 하지 않으며, 통과 시 2027년 5월 5일 시행된다. 유타의 등록 의료용 환자는 10만 명을 넘는다. 제출 단계로 표결 전이며, 현 문구로는 유사 법을 둔 오리건·워싱턴 등 기호용 허용 주는 협정 대상이 될 수 없다.",
+    "summaryEn": "Utah Rep. Jennifer Dailey-Provost (D) filed HB 143 for the 2027 session. It would let the state's Specialized Product Licensing Board sign agreements allowing Utah medical licensees to import and export with 'medical cannabis states' that do not authorize nonmedical sales, conditioned on public health standards, a tracking system and coordinated enforcement. Unlike similar laws elsewhere, it is not contingent on federal change, and it would take effect May 5, 2027 if enacted. Utah has more than 100,000 registered patients. The bill has only been filed, and as written it would exclude recreational states such as Oregon and Washington that have similar laws.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-22",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/utah-medical-marijuana-businesses-could-import-and-export-across-state-lines-under-new-bill-for-2027-session/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261224,
   ...ARTICLES_20261223,
   ...ARTICLES_20261222,
   ...ARTICLES_20261221,
