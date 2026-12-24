@@ -5055,7 +5055,136 @@ const ARTICLES_20261224: Article[] = [
   }
 ];
 
+// ── 2026-12-25 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261225: Article[] = [
+  {
+    "id": 320,
+    "title": "중기부 \"의료용 대마 국산화로 6.5조 신시장\" — 마약류관리법 개정안 주요 내용 설명, 경북 헴프특구 6년간 유출 '0건'",
+    "titleEn": "SME ministry briefs on cannabis drug law amendment, citing a ₩6.5 trillion market and zero diversion in Gyeongbuk hemp zone",
+    "summary": "중소벤처기업부는 12월 23일 여의도 중소기업중앙회에서 국회 법사위를 통과한 마약류관리법 개정안의 주요 내용과 기대 효과를 설명했다. 개정안은 대마 유래 의료용 약물을 향정신성의약품으로 관리해 국내 제조를 허용하고, 지정 재배구역에서 의약품 제조용 대마 재배를 허용하되 생산·폐기·보고 의무를 부과하며, 의료용마약류원료관리센터 설립 근거를 담았다. 중기부는 2020년 8월 지정된 경북 산업용 헴프 규제자유특구(16개 기업·기관 참여)에서 6년간 도난·불법 유출 사고가 한 건도 없었다고 밝혔고, 의료용 CBD 시장이 지난해 2조5천억 원에서 2030년 6조5천억 원으로 커질 것으로 전망했다. 시장 규모는 정부 측 추정치이며, 개정안은 본회의 의결이 남아 있다.",
+    "summaryEn": "On December 23 the Ministry of SMEs and Startups briefed reporters on the Narcotics Control Act amendment that has cleared the Assembly's Legislation and Judiciary Committee. The bill would manage cannabis-derived medicines as psychotropic drugs to allow domestic manufacturing, permit cultivation of cannabis for drug production in designated zones with production, disposal and reporting duties, and create a medical narcotics raw-material management center. The ministry said the Gyeongbuk industrial hemp regulation-free zone, designated in August 2020 with 16 companies and institutions, recorded no theft or diversion in six years, and projected the medical CBD market to grow from ₩2.5 trillion last year to ₩6.5 trillion by 2030. The market figures are government estimates, and the bill still needs a plenary vote.",
+    "category": "domestic",
+    "categoryLabel": "국내",
+    "date": "2026-12-23",
+    "country": "한국",
+    "link": "https://view.asiae.co.kr/article/2026122310161603985",
+    "source": "아시아경제, 연합뉴스",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80",
+    "relatedArticleIds": [
+      309
+    ]
+  },
+  {
+    "id": 321,
+    "title": "트럼프, 2026 농업법 서명 — 헴프 '총 THC' 검사 전환·중범죄 전과 금지 폐지, '1% 과실 조항' 문구 오류는 남아",
+    "titleEn": "Trump signs 2026 Farm Bill changing hemp crop rules, leaving a drafting error in the 1% negligence clause",
+    "summary": "트럼프 대통령이 12월 23일 2026 농업법에 서명했다. 법안은 하원(376대 43)과 상원(88대 9)을 통과했으며, 헴프 검사 기준을 델타-9에서 총 THC로 바꾸고, 산업용 헴프만 재배하는 농가는 육안 검사·성과 기반 샘플링·인증 종자를 쓸 수 있게 했다. 연방 10년 중범죄 마약 전과 금지는 폐지하되, 고의로 기준 초과 작물을 생산한 사람은 5년간 참여를 막는다. 다만 '식물 내 총 THC 1% 이하'를 과실 위반으로 규정한 문구 오류로 문자 그대로 읽으면 합법 범위가 위반이 되는 문제가 남아, 업계 단체는 별도 입법으로 기술적 수정을 추진하겠다고 밝혔다. 12월 11일 발효된 연방 THC 제품 금지는 이 법으로 바뀌지 않았다.",
+    "summaryEn": "President Trump signed the 2026 Farm Bill on December 23 after it passed the House 376-43 and the Senate 88-9. It shifts hemp testing from delta-9 to total THC, lets farmers growing only industrial hemp use visual inspection, performance-based sampling or certified seed, and drops the federal 10-year felony drug-conviction ban while barring for five years anyone who knowingly grew a non-compliant crop. A drafting error in the negligence clause, which refers to total THC 'of not more than 1 percent in the plant', would read literally as making the legal range a violation; an industry group says it will seek a technical fix, which requires separate legislation. The federal THC product ban that took effect December 11 is unchanged.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-23",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      280
+    ]
+  },
+  {
+    "id": 322,
+    "title": "DEA \"캘리포니아 의료용 대마 사업자 등록 승인 안 한다\" — 의료·성인용 분리와 의사 추천서 요건 문제 삼아",
+    "titleEn": "DEA says it will not approve any California medical marijuana business registrations until state addresses its concerns",
+    "summary": "캘리포니아 대마관리국(DCC)은 12월 22일 사업자 공지에서 DEA 본부가 주정부가 두 가지 문제를 해결할 때까지 캘리포니아 신청자를 승인하지 않겠다고 통보했다고 밝혔다. 쟁점은 의료용과 성인용 사업의 분리, 그리고 서면 의료 추천서 요건이다. DCC는 5월 긴급규칙에 따른 의료·성인용 별도 면허만으로는 충분하지 않을 수 있고, DEA가 어느 정도의 분리를 요구하는지는 밝히지 않았다고 설명했다. DEA는 델라웨어·DC·일리노이·미네소타·노스다코타·오리건 신청자도 거부했으며, 10월에는 약 7천 건 신청 중 7개 주 900여 곳을 등록했다. DCC는 DEA의 추가 설명을 기다리는 중이다.",
+    "summaryEn": "In a December 22 licensee update, California's Department of Cannabis Control said DEA headquarters told it that it would not approve any California applicants until the state addresses two issues: separation of medical and adult-use operations, and its requirements for written medical recommendations. DCC said separate medical and adult-use licenses under its May emergency rules may not be enough, and DEA has not said how much separation it requires. DEA has also refused medical applicants in Delaware, DC, Illinois, Minnesota, North Dakota and Oregon; in October it registered more than 900 dispensaries in seven states out of nearly 7,000 applicants. DCC is awaiting clarification from DEA.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-22",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/dea-wont-approve-any-california-medical-marijuana-businesses-for-rescheduling-protections-unless-state-addresses-its-concerns-officials-say/",
+    "source": "Marijuana Moment, California DCC",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      288
+    ]
+  },
+  {
+    "id": 323,
+    "title": "美 농무부, 헴프 'DEA 등록 검사소' 의무 2027년 말까지 또 유예 — 5년 연속 연기",
+    "titleEn": "USDA again delays DEA-registered lab requirement for hemp testing to end of 2027, fifth straight year",
+    "summary": "미 농무부(USDA) 농업마케팅청은 12월 22일 헴프 THC 검사를 DEA 등록 검사소에서만 하도록 한 요건의 집행을 2027년 12월 31일까지 유예한다고 발표했다. 기존 유예는 2026년 말 만료 예정이었다. USDA는 DEA 등록 절차 지연과 2027년 재배 시즌의 승인 검사 역량 부족을 이유로 들었으며, 2022년 12월 이후 5년 연속 연기다. 새 농업법은 USDA가 DEA와 협의해 검사소를 인증하도록 했으나, 2027년 안에 등록 문제가 해결될지는 불확실하다.",
+    "summaryEn": "USDA's Agricultural Marketing Service announced on December 22 that it will delay enforcing the requirement that hemp THC testing be done at DEA-registered labs until December 31, 2027; the previous extension was due to expire at the end of 2026. USDA cited setbacks in completing the DEA process and inadequate approved lab capacity for the 2027 growing season, making this the fifth straight year of delays since December 2022. The new Farm Bill has USDA accredit labs in consultation with DEA, but whether registration problems are resolved in 2027 remains uncertain.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-22",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/hemp-farmers-can-keep-using-labs-that-arent-dea-registered-for-another-year-usda-says-citing-setbacks-for-cannabis-testing-facilities/",
+    "source": "Marijuana Moment, USDA AMS",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      321
+    ]
+  },
+  {
+    "id": 324,
+    "title": "뉴햄프셔 HB 127, 의료용 대마 환자 자가재배 허용 추진 — 성숙주 3그루·재배지 8온스 소지",
+    "titleEn": "New Hampshire HB 127 would let medical cannabis patients grow at home and possess up to eight ounces",
+    "summary": "뉴햄프셔 민주당 웬디 토머스 하원의원이 의료용 대마 환자와 보호자의 자가재배를 허용하는 HB 127을 사전 발의했다. 성숙주 3그루·미성숙주 3그루·묘목 12그루까지 키울 수 있고, 재배지에서 사용 가능한 대마 8온스까지 소지할 수 있으며, 재배 면적은 50제곱피트(공동 100제곱피트)로 제한된다. 전신 법안 HB 53은 지난해 하원을 328대 42로 통과했지만 상원에서 12대 12 동률 뒤 보류됐다. 2027년 1월 6일 정식 상정 예정인 발의 단계 법안으로, 통과 시 2027년 7월 1일 시행된다.",
+    "summaryEn": "New Hampshire Rep. Wendy Thomas (D) has prefiled HB 127 to let medical cannabis patients and caregivers grow at home. It would allow up to three mature plants, three immature plants and 12 seedlings, possession of up to eight ounces of usable cannabis at the grow site, and a canopy of 50 square feet (100 if shared). A predecessor, HB 53, passed the House 328-42 last year but stalled in the Senate after a 12-12 tie. The bill is only prefiled, with formal introduction set for January 6, 2027, and would take effect July 1, 2027 if passed.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-22",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/medical-marijuana-patients-in-new-hampshire-could-grow-plants-at-home-and-possess-up-to-eight-ounces-under-new-bill/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      305
+    ]
+  },
+  {
+    "id": 325,
+    "title": "Organigram의 Aurora 인수, 양사 주주총회서 94~95% 찬성 — 법원 승인 거쳐 2027년 1월 종료 예정",
+    "titleEn": "Organigram and Aurora shareholders approve acquisition with about 94-95% support; closing expected January 2027",
+    "summary": "캐나다 Organigram의 Aurora 인수안이 12월 23일 양사 온라인 주주총회에서 승인됐다. Aurora 주주는 약 94%, Organigram 주주는 약 95%(BAT 보유분 제외 시 약 85%)가 찬성했다. 인수가는 주당 7.80캐나다달러, 완전희석 기준 지분가치 약 5억6,100만 캐나다달러로, 커러리프의 경쟁 제안은 이로써 무산됐다. 독일 외국인투자 심사(12월 4일)와 캐나다 경쟁당국(12월 9일) 승인은 이미 받았고, 2027년 1월 4일 BC주 대법원 최종 승인 심리만 남아 거래 종료는 1월로 예상된다.",
+    "summaryEn": "Organigram's acquisition of Aurora was approved at both companies' virtual shareholder meetings on December 23, with about 94% of Aurora votes and about 95% of Organigram votes (about 85% excluding BAT's shares) in favor. The deal values Aurora at C$7.80 per share, about C$561 million on a fully diluted basis, ending Curaleaf's competing bid. German FDI clearance (December 4) and Canadian Competition Bureau clearance (December 9) are in hand; only a BC Supreme Court final order hearing on January 4, 2027 remains, with closing expected in January.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-23",
+    "country": "캐나다",
+    "link": "https://stratcann.com/news/organigram-and-aurora-shareholder-votes-clear-path-for-acquisition/",
+    "source": "StratCann",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    "relatedArticleIds": [
+      252
+    ]
+  },
+  {
+    "id": 326,
+    "title": "고용량 THC 25mg, 실로시빈과 비슷한 '신비 체험' 유발 — 존스홉킨스 4명 파일럿 연구",
+    "titleEn": "High-dose THC produced psilocybin-like mystical experiences in a four-person Johns Hopkins pilot study",
+    "summary": "존스홉킨스대 프레더릭 배럿 연구팀이 Psychopharmacology에 발표한 파일럿 연구에서 건강한 성인 4명(31~47세)에게 경구 THC 25mg, 실로시빈 25mg, 위약을 각각 다른 세션에서 투여했다. THC는 용량·참가자·제형에 따라 실로시빈과 유사한 신비형 체험과 의식 변화를 일으켰고, 합성 THC 25mg을 받은 2명은 효과가 대마보다 고전적 환각제나 해리성 약물에 가깝다고 평가했다. 메스꺼움·환시·심리적 불편 등이 보고됐고 50mg 투여 시 효과가 다음 날까지 이어졌다. 연구팀은 THC가 환각제 임상시험의 맹검 유지용 대조약이 될 가능성을 제시했지만, 참가자가 4명뿐이라 통계 분석이 불가능한 예비 결과다.",
+    "summaryEn": "In a pilot study published in Psychopharmacology, Frederick Barrett's team at Johns Hopkins gave four healthy adults (ages 31-47) 25 mg oral THC, 25 mg psilocybin and placebo in separate sessions. THC produced mystical-type experiences and altered consciousness resembling psilocybin, varying by dose, participant and formulation, and both participants given 25 mg synthetic THC rated the effects as closer to a classic psychedelic or dissociative than to cannabis. Nausea, visual hallucinations and psychological discomfort were reported, and effects of a 50 mg dose lasted into the next day. The authors suggest THC could serve as an active comparator to protect blinding in psychedelic trials, but with only four participants the results are preliminary and not statistically analyzed.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-22",
+    "country": "미국",
+    "link": "https://www.psypost.org/could-high-dose-thc-help-solve-psychedelic-researchs-biggest-blinding-problem/",
+    "source": "PsyPost, Psychopharmacology",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261225,
   ...ARTICLES_20261224,
   ...ARTICLES_20261223,
   ...ARTICLES_20261222,
