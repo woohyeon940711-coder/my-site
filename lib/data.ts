@@ -5183,7 +5183,91 @@ const ARTICLES_20261225: Article[] = [
   }
 ];
 
+// ── 2026-12-26 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261226: Article[] = [
+  {
+    "id": 327,
+    "title": "하와이 주지사, 마약 소지 경범죄 일괄 사면 — 1973년 이후 대마 소지 포함 1만 명 이상 대상",
+    "titleEn": "Hawaii Governor Issues Mass Pardon for Low-Level Drug Possession, Including Marijuana — Over 10,000 People Since 1973",
+    "summary": "조시 그린 하와이 주지사(민주)가 12월 24일 1973년 1월 1일 이후 저위험 마약 소지죄로 유죄 판결을 받은 1만 명 이상에게 일괄 사면을 단행했다. 대마 소지(3급 유해약물 조장죄)가 포함되며, 살인·성폭력·가정폭력 등 중범죄 전력자는 제외됐다. 주 형사사법데이터센터가 해당 기록에 사면 표기를 추가하고 온라인 확인 절차를 안내할 예정이다. 사면은 유죄 기록 자체를 말소하지 않으며, 대마만 해당하는 건수는 공개되지 않았고 하와이의 성인용 합법화 법안은 2026년에도 하원에서 무산됐다.",
+    "summaryEn": "Hawaii Gov. Josh Green (D) on Dec. 24 issued a blanket pardon to more than 10,000 people convicted of low-level drug possession since Jan. 1, 1973, including marijuana possession. People with serious felonies such as murder, sexual assault and domestic violence are excluded. The state Criminal Justice Data Center will add a pardon notation to eligible records and post online verification instructions. Pardons do not erase convictions, the number of marijuana-only cases was not disclosed, and Hawaii's legalization bills again died in the House in 2026.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-24",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 328,
+    "title": "뉴욕주 법안 A00030, 불법 헴프 THC 음료 판매점 신고 시 50달러 보상 — 최소 2만5천 달러 기금",
+    "titleEn": "New York Bill A00030 Would Pay $50 Rewards for Reporting Stores Illegally Selling Hemp THC Drinks",
+    "summary": "뉴욕주 존 자카로 하원의원(민주)이 무면허 헴프 카나비노이드 음료 판매를 사진으로 주 대마관리국(OCM)에 신고하면 최대 50달러를 지급하는 '불법 대마 보상 프로그램' 법안(A00030, 2027년 회기)을 제출했다. 주 대마 세입기금에서 최소 2만5천 달러(50달러 500건분)를 배정하고, 위반 매장 1곳당 보상은 1회로 제한한다. 대상은 헴프 음료에 한정되며 무면허 대마 판매는 포함되지 않는다. 연방 헴프 THC 제품 금지가 12월 11일 발효된 데 따른 후속 입법으로, 아직 제출 단계이며 보상금 지급은 예산 배정이 전제다.",
+    "summaryEn": "New York Assemblymember John Zaccaro Jr. (D) filed bill A00030 for the 2027 session to create an Illegal Cannabis Reward Program paying up to $50 for photo reports of unlicensed hemp cannabinoid beverage sales sent to the Office of Cannabis Management. It sets aside at least $25,000 from the state cannabis revenue fund, enough for 500 awards, with one award per violating location. It covers only hemp beverages, not unlicensed marijuana sales. The bill follows the federal hemp THC ban that took effect Dec. 11; it has only been filed, and awards depend on appropriation.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-24",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 329,
+    "title": "메인주 공화당 의원, 연방 금지와 무관하게 헴프 THC 제품 합법 유지하는 긴급 법안 제출 — 주 자체 0.3% 기준 유지",
+    "titleEn": "Maine GOP Lawmaker Files Emergency Bill to Keep Hemp THC Products Legal Despite Federal Ban",
+    "summary": "메인주 데이비드 보이어 하원의원(공화)이 주 헴프 정의에서 연방법 참조 조항을 삭제해, 연방 기준 변경과 관계없이 메인주 자체의 '델타-9 THC 0.3%' 기준을 유지하는 긴급 법안을 제출했다. 연방은 12월 11일부터 용기당 총 THC 0.4mg을 넘는 헴프 제품 대부분을 불법화했다. 긴급 조항이 있어 의회 3분의 2 찬성 시 즉시 발효되고, 아니면 회기 종료 90일 뒤(늦여름) 발효된다. 법안 번호도 아직 부여되지 않은 제출 단계로, 주법이 바뀌어도 연방 단속 위험은 남는다.",
+    "summaryEn": "Maine Rep. David Boyer (R) filed an emergency bill to strike the reference to federal law from the state's hemp definition, keeping Maine's own 0.3% delta-9 THC standard regardless of federal changes. Since Dec. 11, federal law bans most hemp products with more than 0.4 mg total THC per container. With an emergency clause, it takes effect immediately if two-thirds of lawmakers approve, otherwise 90 days after adjournment in late summer. The bill has only been filed and has no number yet, and federal enforcement risk would remain even if state law changes.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-21",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/maine-gop-lawmaker-files-bill-to-keep-hemp-thc-products-legal-in-state-despite-federal-ban/",
+    "source": "Marijuana Moment (Maine Morning Star)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 330,
+    "title": "이스라엘, 캐나다 의료용 대마 수출업체 14곳에 '최저가격 약정' 제안 — kg당 C$2,818, 반덤핑 관세 대안",
+    "titleEn": "Israel Invites 14 Canadian Medical Cannabis Exporters to Submit Price Undertakings — C$2,818/kg Floor as Alternative to Anti-Dumping Duties",
+    "summary": "이스라엘 경제산업부가 12월 23일자 서한으로 캐나다 의료용 대마 생산자 14곳에 수령 후 14일 안에 가격 약정안을 제출하라고 요청했다. 제안된 비구속 최저 수출가는 kg당 2,818캐나다달러(EXW)로, 12월 2일 예비판정에서 부과한 10.9~246.3%의 잠정 반덤핑 예치금을 대신하는 방안이다. 캐나다산 수입은 2023년 1만4,589kg에서 2025년 2만7,723kg으로 늘었고, 같은 기간 이스라엘산 점유율은 73%에서 49%로 떨어져 국내 농장 19곳이 문을 닫았다. 대(對)이스라엘 수출의 절반 이상을 차지하는 크로노스(Growco)는 명단에서 빠졌고, 이스라엘 재무부·보건부는 관세에 반대하고 있어 최종 결론은 나지 않았다.",
+    "summaryEn": "Israel's Ministry of Economy and Industry, in a letter dated Dec. 23, invited 14 Canadian medical cannabis producers to submit price undertaking proposals within 14 days of receipt. The proposed non-binding minimum export price is C$2,818/kg EXW, as an alternative to the provisional anti-dumping securities of 10.9% to 246.3% set in the Dec. 2 preliminary ruling. Canadian imports rose from 14,589 kg in 2023 to 27,723 kg in 2025 while the domestic share fell from 73% to 49% and 19 local farms closed. Cronos (Growco), over half of Canadian exports to Israel, was not on the list, and Israel's finance and health ministries oppose the duties, so no final decision has been made.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-24",
+    "country": "이스라엘",
+    "link": "https://stratcann.com/news/israel-invites-14-canadian-medical-cannabis-exporters-to-submit-price-agreements/",
+    "source": "StratCann",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    "relatedArticleIds": [
+      251
+    ]
+  },
+  {
+    "id": 331,
+    "title": "버지니아 의료용 대마 환자 조사: 91% '처방 진통제 필요 줄어' — 68%는 '가격 비합리적'",
+    "titleEn": "Virginia Medical Cannabis Survey: 91% of Patients Say It Reduces Need for Prescription Pain Drugs, 68% Say Cost Is Unreasonable",
+    "summary": "버지니아 대마관리청(CCA)이 9월 14일~10월 16일 실시한 설문에 환자 348명과 의료인 90명이 응답했다. 환자의 94%가 상태가 개선됐다고 답했고, 91%는 처방 진통제 필요가 줄었다고 응답해 2024년(82%)보다 높아졌다. 반면 68%는 비용이 합리적이지 않다고 했고, 47%는 필요한 양을 감당할 수 없으며 42%는 DC·메릴랜드 등 주 밖 판매점에서도 구매한 적이 있다고 답했다. 자발적 응답자를 대상으로 한 자기보고식 조사여서 실제 처방약 감소 효과를 입증하지는 않는다.",
+    "summaryEn": "Virginia's Cannabis Control Authority surveyed patients from Sept. 14 to Oct. 16, drawing responses from 348 patients and 90 practitioners. 94% of patients said medical cannabis improved their condition and 91% said it reduced their need for prescription pain drugs, up from 82% in 2024. But 68% said costs are unreasonable, 47% cannot afford the amount they need, and 42% have also bought from out-of-state dispensaries such as in DC and Maryland. It is a self-reported survey of voluntary respondents and does not prove an actual reduction in prescription drug use.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-24",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-need-for-prescription-pain-drugs-but-most-say-it-costs-too-much-state-survey-finds/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261226,
   ...ARTICLES_20261225,
   ...ARTICLES_20261224,
   ...ARTICLES_20261223,
