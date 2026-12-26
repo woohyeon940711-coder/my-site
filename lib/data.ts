@@ -5266,7 +5266,88 @@ const ARTICLES_20261226: Article[] = [
   }
 ];
 
+// ── 2026-12-27 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261227: Article[] = [
+  {
+    "id": 332,
+    "title": "남아공 6개 기관 코호트: 의료용 대마 6개월 후 환자 72%가 오피오이드 50% 이상 감량 — 302명 관찰 연구 프리프린트",
+    "titleEn": "South African multicentre cohort: 72% of 302 chronic-pain patients cut opioid use by at least half after six months of medical cannabis (preprint)",
+    "summary": "남아공 6개 임상 기관에서 만성 통증 환자 302명을 6개월간 추적한 전향적 코호트 연구 결과가 12월 23일 프리프린트로 공개됐다. 기저 시점 99.7%가 오피오이드를 쓰고 있었는데, 6개월 뒤 72%가 사용량을 50% 이상 줄였고 81.8%는 완전히 끊었다고 연구진은 보고했다. 통증 점수는 3.4에서 3.0으로 낮아졌고 64%가 임상적으로 의미 있는 완화를, 83.2%가 수면 개선을 보고했으며, 꽃(flower)·병용 사용자가 오일 단독 사용자보다 개선 폭이 컸다. 다만 무작위 대조군이 없는 관찰 연구이자 동료 심사를 거치지 않은 프리프린트로, 연구진도 무작위 대조시험(RCT)이 필요하다고 밝혔다.",
+    "summaryEn": "A six-month prospective cohort of 302 chronic-pain patients at six South African clinical sites was posted as a preprint on December 23. At baseline 99.7% were using opioids; after six months the authors report that 72% had cut opioid use by at least 50% and 81.8% had stopped entirely. Pain scores fell from 3.4 to 3.0, 64% reported clinically meaningful relief and 83.2% better sleep, with flower and combination users improving more than oil-only users. It is a non-randomized observational study and a preprint not yet peer reviewed; the authors themselves call for randomized controlled trials.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-23",
+    "country": "남아프리카공화국",
+    "link": "https://www.preprints.org/manuscript/202612.2546",
+    "source": "Preprints.org (Gallow & Katerere)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  },
+  {
+    "id": 333,
+    "title": "미시간, 대마 검사소 'Infinite Chemical Analysis Labs' 면허 영구 반납 명령 — 계산 오류·재검사 누락 적발, 1월 15일 발효",
+    "titleEn": "Michigan forces Infinite Chemical Analysis Labs to permanently surrender its marijuana testing licenses over calculation errors and missed retests",
+    "summary": "미시간 대마규제청(CRA)은 12월 23일 잭슨 소재 검사기관 Infinite Chemical Analysis Labs가 의료용·성인용 대마 검사 면허를 영구 반납하는 동의 명령에 합의했다고 발표했다. 이 업체가 다른 검사소를 상대로 낸 민원 8건의 원자료를 검토하는 과정에서 승인된 표준작업절차(SOP)와 실제 검사 방식이 다르다는 점이 드러났고, 2025년 11월 현장 점검에서는 계산 오류, 재검사 누락, Metrc 기록과 분석증명서(COA) 불일치 등이 확인됐다. 업체는 불항쟁(no contest)을 택했고, 면허는 갱신·복원할 수 없다. 명령은 2027년 1월 15일 발효되며 그때까지는 검사 권한이 유지된다.",
+    "summaryEn": "Michigan's Cannabis Regulatory Agency announced on December 23 that Jackson-based Infinite Chemical Analysis Labs agreed to consent orders permanently surrendering its adult-use and medical marijuana testing licenses. A review of raw data the lab submitted to back eight complaints against other labs revealed gaps between its approved procedures and its actual methods, and a November 2025 inspection found incorrect calculations, missing retests and Metrc entries that did not match certificates of analysis. The lab pleaded no contest and the licenses cannot be renewed or reinstated. The orders take effect January 15, 2027, and the lab keeps testing authority until then.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-23",
+    "country": "미국",
+    "link": "https://www.metrotimes.com/weed-2/michigan-cannabis-testing-lab-infinite-chemical-analysis-licenses/",
+    "source": "Metro Times / Michigan CRA",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 334,
+    "title": "미네소타 대마관리청, 'CanRenew' 지역 재투자 보조금 1,080만 달러 지급 — 56개 단체, 첫해 100만 달러서 10배",
+    "titleEn": "Minnesota awards $10.8 million in CanRenew grants to 56 organizations for communities harmed by cannabis prohibition",
+    "summary": "미네소타 대마관리청(OCM)은 12월 23일 대마 금지 정책으로 피해를 입은 지역사회를 위한 'CanRenew' 보조금 수혜 단체 56곳을 발표했다. 약 150개 신청 단체 중 선정됐으며 2026~27 회계연도 총액은 1,080만 달러로, 첫해의 12개 단체·100만 달러에서 크게 늘었다. 단체당 지원액은 1만~100만 달러이며, 트윈시티 7개 카운티 대도시권이 45건(943만 달러)으로 대부분을 차지했다. 보조금은 1년 단위이며, 2027~28 회계연도 수혜자는 2027년 봄 발표될 예정이다.",
+    "summaryEn": "Minnesota's Office of Cannabis Management on December 23 named 56 recipients of its CanRenew grants for communities harmed by cannabis prohibition. They were chosen from nearly 150 applicants and will share $10.8 million for fiscal 2026-27, up from $1 million for 12 organizations in the program's first year. Awards range from $10,000 to $1 million, and the seven-county Twin Cities metro accounts for 45 projects worth $9.43 million. Grants last one year; recipients for fiscal 2027-28 are due to be announced in spring 2027.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-23",
+    "country": "미국",
+    "link": "https://content.govdelivery.com/accounts/MNOCM/bulletins/4375c64",
+    "source": "Minnesota Office of Cannabis Management",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 335,
+    "title": "네바다 대마규제위원회, 분기별 산업 데이터 대시보드 공개 — 면허·수확·판매·검사 Metrc 데이터 2024년부터 제공",
+    "titleEn": "Nevada Cannabis Compliance Board launches quarterly data dashboard on licenses, harvests, sales and testing",
+    "summary": "네바다 대마규제위원회(CCB)가 주 전체 대마 산업 데이터를 분기마다 공개하는 '데이터 대시보드'를 내놓았다고 12월 24일 FOX5가 보도했다. 대시보드는 주의 종자-판매 추적 시스템인 Metrc 자료를 바탕으로 산업 개요, 면허, 수확, 소매 판매, 검사 등 5개 화면으로 구성되며, 2024년 1분기부터 현재 분기까지 선택해 볼 수 있다. 일부 항목은 전 분기 대비 변화도 보여준다. 다만 데이터는 분기 말 Metrc 기준이며 사업자의 수정에 따라 바뀔 수 있다.",
+    "summaryEn": "Nevada's Cannabis Compliance Board has launched a data dashboard that publishes statewide cannabis industry figures every quarter, FOX5 reported on December 24. Built on the state's Metrc seed-to-sale tracking data, it has five pages covering an industry snapshot, licenses, harvests, retail sales and testing, and users can pick any quarter from Q1 2024 onward. Some tiles show quarter-over-quarter change. The figures reflect Metrc at quarter end and may change as licensees update or correct their records.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-24",
+    "country": "미국",
+    "link": "https://www.fox5vegas.com/2026/12/24/nevada-cannabis-compliance-board-launches-quarterly-data-dashboard/",
+    "source": "FOX5 Vegas / Nevada CCB",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 336,
+    "title": "캐노피 그로스 CFO 톰 스튜어트, 1월 15일 퇴사 — 대마 업계 밖으로 이직, 상임 CFO 공석 속 후임 물색",
+    "titleEn": "Canopy Growth CFO Tom Stewart to leave January 15 for a role outside cannabis; search for permanent CFO under way",
+    "summary": "캐나다 대마 기업 캐노피 그로스(TSX: WEED, 나스닥: CGC)는 토머스(톰) 스튜어트 최고재무책임자(CFO)가 대마 업계 밖의 자리로 옮기기 위해 2027년 1월 15일 회사를 떠난다고 발표했다. 같은 날 6년 차 재무 담당 부사장(VP Controller) 서맨사 아이제너가 수석회계책임자(PAO)를 맡을 예정이며, 이사회는 상임 CFO 선임 절차에 착수했다. 루크 몽고 CEO는 스튜어트가 재무구조와 자본 배분 개편을 이끌었다고 평가했다. 상임 후임자는 아직 정해지지 않았다.",
+    "summaryEn": "Canadian cannabis producer Canopy Growth (TSX: WEED, Nasdaq: CGC) said CFO Thomas (Tom) Stewart will leave on January 15, 2027 to take a role outside the cannabis industry. Samantha Eisener, VP Controller with six years at the company, is expected to become Principal Accounting Officer that day, and the board has begun a search for a permanent CFO. CEO Luc Mongeau credited Stewart with reshaping the balance sheet and capital allocation. No permanent successor has been named yet.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-23",
+    "country": "캐나다",
+    "link": "https://www.businesswire.com/news/home/20261223784474/en/Canopy-Growth-Announces-Chief-Financial-Officer-Transition-Plan",
+    "source": "Business Wire / Canopy Growth",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261227,
   ...ARTICLES_20261226,
   ...ARTICLES_20261225,
   ...ARTICLES_20261224,
