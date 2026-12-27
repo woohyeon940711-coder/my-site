@@ -5346,7 +5346,103 @@ const ARTICLES_20261227: Article[] = [
   }
 ];
 
+// ── 2026-12-28 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261228: Article[] = [
+  {
+    "id": 337,
+    "title": "뉴햄프셔 HB 192, 의료용 대마 주간(州間)·국제 거래 허용 추진 — 연방 정책 허용 시에만 발동하는 조건부 법안",
+    "titleEn": "New Hampshire HB 192 would let medical marijuana businesses trade across state and national borders once federal policy allows it",
+    "summary": "뉴햄프셔 민주당 웬디 토머스 하원의원이 2027년 회기용 HB 192를 제출했다. 법안은 연방법·정책이 DEA 등록 사업자나 해외의 합법 수출입 사업자와의 거래를 허용할 경우 보건복지부(DHHS)가 주간 판매와 국제 수출입 규칙을 만들 수 있도록 하고, 비영리 대체치료센터(ATC)의 공급 대상에 '기타 사업자'를 추가한다. 환자 등록카드 안내문에서 '연방 형사처벌을 막지 못한다'·'총기 소유권이 거부될 수 있다'는 문구도 삭제하며, 통과 후 60일 뒤 시행된다. 아직 발의 단계로, 합법화에 반대하는 에이엇 주지사의 입장은 확인되지 않았다.",
+    "summaryEn": "New Hampshire Rep. Wendy Thomas (D) filed HB 192 for the 2027 session. It would let the health department write rules for interstate sales and international imports and exports, but only if federal law or policy allows trade with DEA-registered or lawfully authorized foreign businesses, and would add 'other businesses' to those nonprofit alternative treatment centers may supply. It also drops patient-notice language warning that a registry card offers no federal protection and could cost gun rights, and would take effect 60 days after passage. It is only a filed bill, and Gov. Kelly Ayotte's position is unknown.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-26",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 338,
+    "title": "美 회계감사원(GAO) \"백악관 마약정책실, 법정 성과측정 요건 여전히 미충족\" — 440억 달러 예산·18개 기관 조정",
+    "titleEn": "GAO says the White House drug policy office still fails legal requirements to measure the effectiveness of its drug control efforts",
+    "summary": "미 회계감사원(GAO)은 보고서 GAO-27-109271에서 18개 연방기관과 440억 달러 규모 마약통제 예산을 조정하는 백악관 국가마약통제정책실(ONDCP)이 법이 요구하는 성과 측정 요건을 아직 충족하지 못했다고 밝혔다. 2026 국가마약통제전략은 측정 가능한 장기 목표를 제시했지만, 성과평가 계획에 기관별 지표·연간 목표치·소요 자원 추정이 빠졌다는 지적이다. GAO는 1993년부터 비슷한 문제를 제기해 왔으며, ONDCP는 2027 회계연도 예산 요약 등 보완 문서로 요건을 채우겠다고 답했다. 감사 지적 단계로 법적 제재나 예산 조치가 뒤따른 것은 아니다.",
+    "summaryEn": "In report GAO-27-109271, the Government Accountability Office found that the Office of National Drug Control Policy, which coordinates 18 federal agencies and a $44 billion drug control budget, still does not meet legally required performance measurement standards. The 2026 National Drug Control Strategy sets measurable long-term goals, but its evaluation plan lacks agency-level measures, annual targets and resource estimates. GAO has raised similar concerns since 1993, and ONDCP says it will meet the remaining requirements through supplementary documents such as its FY2027 budget summary. This is an audit finding, with no sanctions or budget action attached.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-26",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/white-house-office-overseeing-war-on-drugs-still-isnt-meeting-legal-requirements-to-measure-effectiveness-of-its-efforts-federal-watchdog-says/",
+    "source": "Marijuana Moment / The Center Square / GAO",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 339,
+    "title": "노스캐롤라이나 헴프 기업 Hemp Farmacy, 연방 THC 금지 후 직원 3분의 1 감원·매장 3곳 폐쇄",
+    "titleEn": "North Carolina's Hemp Farmacy lays off a third of its staff and closes about three stores after the federal hemp THC ban",
+    "summary": "용기당 총 THC 0.4mg을 넘는 헴프 제품을 금지한 연방 규정이 12월 11일 발효된 뒤, 노스캐롤라이나 헴프 업체 Hemp Farmacy가 직원 약 3분의 1을 감원하고 매장 약 3곳을 닫았다고 공동창업자 잭 마운트포드가 WRAL에 밝혔다. 회사는 랄리 매장을 몇 주간 임시 휴업했고, 12월 11일 이후 THC 제품 주문 처리를 중단해 현재는 THC가 없는 제품만 배송한다. 노스캐롤라이나 주법은 2022년 델타-9 THC 0.3% 이하 헴프를 규제약물에서 제외한 이후 바뀌지 않았다. 한 업체의 사례로 업계 전체 고용 영향을 보여주는 통계는 아니다.",
+    "summaryEn": "After the federal rule capping hemp products at 0.4 mg total THC per container took effect on December 11, North Carolina's Hemp Farmacy cut about a third of its staff and closed about three stores, co-founder Zach Mountford told WRAL. The company temporarily closed its Raleigh location for a few weeks, stopped fulfilling THC orders after December 11 and now ships only THC-free products. North Carolina's own hemp law, which since 2022 excludes hemp at or below 0.3% delta-9 THC from controlled substances, is unchanged. This is one company's account, not an industry-wide employment figure.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-26",
+    "country": "미국",
+    "link": "https://www.wral.com/news/local/nc-hemp-compay-lays-off-employees-after-federal-thc-ban-december-2026/",
+    "source": "WRAL",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+    "id": 340,
+    "title": "NORML 분석: 2026년 대마 논문 4,300편 돌파 — 연간 최다 기록 경신 전망, 6년 연속 4,000편 이상",
+    "titleEn": "NORML analysis: more than 4,300 cannabis papers published in 2026, on track for a record year",
+    "summary": "미국 대마 개혁단체 NORML이 PubMed를 분석한 결과, 2026년 들어 대마 관련 논문이 4,300편 넘게 발표돼 기존 최다 기록인 2022년(4,300여 편)을 넘어설 전망이라고 Marijuana Moment가 12월 25일 보도했다. PubMed에 등재된 대마 논문은 1840년 이후 5만7,000편이 넘고, 이 중 4만 편 이상이 2016년 이후 나왔다. 미국에서는 4월 의료용 대마의 Schedule III 이전 이후 연구 환경 변화가 이어지고 있으며, 미국의학협회(AMA)는 10월 FDA에 대마 연구용 '특별 스케줄' 신설을 요청했다. 논문 수를 센 것으로, 연구 결과의 질이나 방향을 평가한 것은 아니다.",
+    "summaryEn": "A NORML analysis of PubMed counts more than 4,300 cannabis-specific papers published so far in 2026, on track to top the 2022 record, Marijuana Moment reported on December 25. PubMed lists over 57,000 cannabis papers going back to 1840, more than 40,000 of them since 2016. The count comes as US research rules shift after medical marijuana moved to Schedule III in April, and the AMA asked FDA in October to create a special schedule for cannabis research. It measures publication volume only, not the quality or direction of findings.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-25",
+    "country": "글로벌",
+    "link": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
+    "source": "Marijuana Moment / NORML",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  },
+  {
+    "id": 341,
+    "title": "캐나다 노바스코샤 법원, 무영장 수색 위헌 판단 — 대마 판매점 주인에게 현금·대마·물품 반환 명령",
+    "titleEn": "Nova Scotia judge rules warrantless search breached the Charter and orders cash, cannabis and property returned to a dispensary owner",
+    "summary": "노바스코샤 주법원 티머시 데일리 판사는 미들색빌 소재 판매점 'Sack Vegas Trading Post' 주인 대니얼 프랜시스에게 압수된 현금·대마·사업 물품을 돌려주라고 명령했다고 StratCann이 보도했다. 법원은 2024년 11월 20일 경찰의 무영장 차고 진입이 캐나다 권리장전 8조(부당한 수색 금지)를 위반했고, 정보서(ITO)의 중대한 오기로 11월 20일·27일 두 차례 영장이 모두 무효라고 판단했으며, 경찰이 대마법상 30일 내 보고 의무도 지키지 않았다고 지적했다. 당시 압수물은 대마 약 7.3kg, 해시 300g, THC 베이프 344개 등이었고, 검찰은 이미 모든 형사 기소를 취하한 상태였다. 다만 판매점 영업의 합법성이나 주인이 주장한 조약상 권리는 판단하지 않았다.",
+    "summaryEn": "Nova Scotia Provincial Court Judge Timothy Daley ordered police to return seized cash, cannabis and business property to Daniel Francis, owner of Sack Vegas Trading Post in Middle Sackville, StratCann reported. The court found the warrantless entry into a garage on November 20, 2024 breached section 8 of the Charter, invalidated both the November 20 and 27 warrants over material misstatements, and said police missed the Cannabis Act's 30-day reporting requirement. Seizures included about 7.3 kg of cannabis, 300 g of hash and 344 THC vapes, and the Crown had already withdrawn all charges. The ruling did not decide whether the store itself is legal or the owner's asserted treaty rights.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-23",
+    "country": "캐나다",
+    "link": "https://stratcann.com/enforcement/judge-orders-return-of-property-to-dispensary-owner-following-warrantless-search/",
+    "source": "StratCann",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 342,
+    "title": "캐나다 국경청, 핼리팩스항서 영국행 대마 590kg 적발 — 올해 1~10월 압수 4만1천kg 중 77%가 국외 반출용",
+    "titleEn": "CBSA seizes 590 kg of cannabis bound for the UK at Halifax; 77% of 41,000 kg seized nationally this year was outbound",
+    "summary": "캐나다 국경서비스청(CBSA)은 핼리팩스 해상 컨테이너 검사시설에서 영국 소재 업체로 향하던 컨테이너를 검사해 진공포장된 건조 대마 1,096봉지, 총 590kg을 적발하고 연방경찰(RCMP)에 넘겼다. 국가표적센터의 10월 말 의뢰에 따른 검사였으며, 영국 그레이터맨체스터 경찰도 캐나다 당국의 통보를 받았다고 밝혔다. CBSA는 2026년 1~10월 전국에서 대마 4만1,000kg 이상을 압수했고 이 중 77%가 캐나다를 빠져나가는 물량이었다고 밝혔다. RCMP 수사가 진행 중이며 아직 기소 소식은 없다.",
+    "summaryEn": "Canada Border Services Agency officers at Halifax's marine container examination facility found 1,096 vacuum-sealed packages of dried cannabis, 590 kg in total, in a container headed to a UK business, and handed it to the RCMP. The search followed a late-October referral from the National Targeting Centre, and Greater Manchester Police said they were alerted by Canadian authorities. CBSA says it seized more than 41,000 kg of cannabis nationwide from January to October 2026, 77% of it leaving Canada. The RCMP investigation is ongoing and no charges have been reported.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-23",
+    "country": "캐나다",
+    "link": "https://stratcann.com/enforcement/cbsa-in-halifax-seizes-590-kg-of-cannabis-destined-for-the-uk/",
+    "source": "StratCann / CBSA",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261228,
   ...ARTICLES_20261227,
   ...ARTICLES_20261226,
   ...ARTICLES_20261225,
