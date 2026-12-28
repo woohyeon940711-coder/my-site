@@ -5441,7 +5441,69 @@ const ARTICLES_20261228: Article[] = [
   }
 ];
 
+// ── 2026-12-29 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261229: Article[] = [
+  {
+    "id": 343,
+    "title": "美 FDA '연방 헴프 THC 금지 관련 기록 공개에 최장 2028년' — 텍사스 헴프업계 소송서 정보공개 지연 드러나",
+    "titleEn": "FDA says releasing records on federal hemp THC ban could take until 2028, new filing in industry lawsuit shows",
+    "summary": "연방 헴프 THC 금지(용기당 총 THC 0.4mg 한도)의 효력정지를 요구하는 텍사스 북부연방지법 러벅지원 소송에서, 원고 측 Save Our Relief(SOR)가 FDA 이메일을 근거로 한 보충 진술서를 제출했다. FDA는 SOR이 2026년 8월 3일 낸 정보공개청구(2026-7407)를 '복잡 트랙'으로 분류해 접수 후 18~24개월이 걸린다고 밝혀, 기록 공개는 2028년 2~8월쯤으로 예상된다. 청구 대상은 FDA의 노먼 버렌바움 관계자와 2025년 8~11월 의회 직원과의 '헴프' 회의 기록 등이다. 헨드릭스 판사는 앞서 긴급 효력정지를 기각했으나, FDA가 2026년 2월까지 내야 했던 칸나비노이드 목록을 내지 않은 점은 행정절차법 위반 소지가 있다고 봤다. 원고의 재심리 신청에 대한 정부 답변 기한이 남아 있어 아직 판결 변화는 없다.",
+    "summaryEn": "In the Northern District of Texas (Lubbock) lawsuit seeking to halt the federal hemp THC ban (0.4 mg total THC per container), plaintiff Save Our Relief filed a supplemental declaration citing an FDA email. FDA placed SOR's August 3, 2026 FOIA request (2026-7407) on a 'complex track' with an 18-24 month turnaround, implying records around February-August 2028. The request seeks records involving FDA official Norman Birenbaum and 'Hemp' meetings with congressional staff in Aug-Nov 2025. Judge Hendrix earlier denied emergency relief but signaled FDA may have violated the APA by missing the February 2026 cannabinoid-list deadline. The government has yet to respond to the reconsideration motion, so no ruling has changed.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/fda-says-it-could-take-until-2028-to-release-records-about-federal-hemp-thc-ban-new-filing-in-industry-lawsuit-shows",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      239,
+      293
+    ]
+  },
+  {
+    "id": 344,
+    "title": "美 헴프 단체, '1회 제공량당 THC 3mg' 2028년까지 허용 'American Hemp Certainty Act' 초안 공개 — 3월 예산안 편입 목표",
+    "titleEn": "Hemp groups unveil American Hemp Certainty Act draft allowing up to 3 mg THC per serving through 2028, targeting March funding deadline",
+    "summary": "전미헴프협회(NHA)와 80여 개 회원사의 Goodness of Hemp Coalition이 연방 THC 금지에 대한 대안으로 'American Hemp Certainty Act' 토론 초안을 공개했다. 초안은 1회 제공량당 총 중독성 칸나비노이드 3mg 이하 제품을 2028년 12월 31일까지 연방 합법으로 인정하고, 음료 1회분은 16온스까지로 정했다. 흡입형, 소비자 직판 헴프 꽃, 합성 델타-8은 제외하며 독립 검사·연령 확인·어린이 보호 포장을 요구하고 FDA 규제 경로와 주 권한을 유지한다. 단체들은 2027년 3월 19일 연방 예산 시한 전 패키지에 넣는 것을 목표로 120대 의회 초 상원 발의를 추진한다. 아직 정식 발의되지 않은 업계 제안 단계로, 포장당 한도도 의견수렴 중이다.",
+    "summaryEn": "The National Hemp Association and the 80-plus-member Goodness of Hemp Coalition released a discussion draft of the American Hemp Certainty Act as an alternative to the federal THC ban. It would keep products with up to 3 mg total intoxicating cannabinoids per serving federally legal through December 31, 2028, with single-serving beverages up to 16 fl oz. Inhalables, direct-to-consumer hemp flower and synthetic delta-8 are excluded, and it requires independent testing, age verification and child-resistant packaging while preserving an FDA pathway and state authority. The groups aim to attach it to funding legislation before the March 19, 2027 deadline via Senate introduction early in the 120th Congress. It is an industry proposal not yet formally introduced, and per-package limits are still open for comment.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-26",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/hemp-industry-groups-unveil-proposal-to-allow-up-to-3-milligrams-of-thc-per-serving-through-2028-target-march-funding-deadline/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      242,
+      321
+    ]
+  },
+  {
+    "id": 345,
+    "title": "휘트머 미시간 주지사, 주정부 대마 표준검사실 법안 SB 704 서명 약속 — THC 함량 부풀리기 차단",
+    "titleEn": "Michigan Gov. Whitmer pledges to sign SB 704 creating state cannabis reference lab to curb THC potency inflation",
+    "summary": "그레천 휘트머 미시간 주지사가 대마규제청(CRA)이 직접 제품을 검사하고 민간 검사소 결과를 감사할 수 있도록 주정부 표준검사실을 설립하는 SB 704에 서명하겠다고 밝혔다. 이 법안은 주지사가 서명하겠다고 한 초당적 법안 73건 중 하나로, 3월 상원(34대 1)과 지난주 하원(92대 8)을 통과했다. 2018년 주민발의 합법화법을 고치는 법이라 양원 4분의 3 찬성이 필요했으며, 검사실 예산 280만 달러는 2024 회계연도에 이미 편성됐다. 휘트머는 다음 주 퇴임하고 1월 1일 조슬린 벤슨 당선인이 취임한다. 서명 약속 단계로, 실제 서명과 검사실 운영 시점은 아직 정해지지 않았다.",
+    "summaryEn": "Michigan Gov. Gretchen Whitmer said she will sign SB 704, which creates a state reference lab so the Cannabis Regulatory Agency can test products and audit private labs. It is among 73 bipartisan bills she plans to enact, after passing the Senate 34-1 in March and the House 92-8 last week. Because it amends the 2018 voter-approved legalization law, it needed three-fourths support in both chambers; $2.8 million for the lab was budgeted in FY2024. Whitmer leaves office next week, with Gov.-elect Jocelyn Benson taking over January 1. This is a pledge to sign; the signing and the lab's start date are not yet set.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-27",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-at-stopping-thc-potency-inflation-though-new-state-run-lab/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      272
+    ]
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261229,
   ...ARTICLES_20261228,
   ...ARTICLES_20261227,
   ...ARTICLES_20261226,
