@@ -5502,7 +5502,148 @@ const ARTICLES_20261229: Article[] = [
   }
 ];
 
+// ── 2026-12-30 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261230: Article[] = [
+  {
+    "id": 346,
+    "title": "美 연방대법원, 1월 8일 대마 사건 2건 상고허가 심의 — '대마 사용자 총기 소지 금지'·워싱턴주 사업자 거주요건",
+    "titleEn": "U.S. Supreme Court to weigh two marijuana cases at Jan. 8 conference — gun ban for users and Washington residency rules",
+    "summary": "미국 연방대법원이 1월 8일 비공개 회의에서 대마 관련 사건 2건의 상고 허가 여부를 심의한다. Baxter v. United States(26-6240)는 '불법 약물 사용자'의 총기 소지를 금지한 연방법 적용에 위험성 입증이 필요한지를 다투며, 8순회 항소법원은 7월 유죄를 유지했다. Peridot Tree WA v. 워싱턴주 주류·대마위원회(26-343)는 대마 사업자 거주 요건이 휴면 통상조항에 위배되는지를 묻는 사건으로, 이를 합헌으로 본 9순회 판결이 1·2순회 판결과 엇갈린다. 상고 허가에는 대법관 9명 중 4명의 찬성이 필요하며, 이번 회의는 심리 여부만 정하는 단계로 본안 판단은 아니다.",
+    "summaryEn": "The U.S. Supreme Court will consider at its January 8 conference whether to take up two marijuana cases. Baxter v. United States (No. 26-6240) asks whether the federal gun ban for unlawful drug users requires proof of dangerousness; the 8th Circuit upheld the conviction in July. Peridot Tree WA v. Washington State Liquor and Cannabis Board (No. 26-343) challenges cannabis business residency requirements under the dormant Commerce Clause, with the 9th Circuit's ruling upholding them conflicting with the 1st and 2nd Circuits. Four of nine justices must vote to grant review; the conference only decides whether to hear the cases, not their merits.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/u-s-supreme-court-to-consider-two-marijuana-cases-on-january-8-involving-gun-rights-and-business-licensing/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 347,
+    "title": "위스콘신 차기 상원의장 \"2027년 회기 첫 100일 안에 대마·헴프 규제 논의\" — 민주당 양원 장악",
+    "titleEn": "Wisconsin's incoming Senate president puts cannabis and hemp regulation on 2027 session's first-100-days agenda",
+    "summary": "위스콘신주 차기 상원의장 마크 스프라이처(민주)는 2027년 회기 첫 100일 안에 '대마와 헴프 규제'를 다루겠다고 밝혔다. 민주당은 11월 중간선거로 상·하원을 모두 장악했고, 차기 다수당 원내대표와 하원의장도 다수당 첫해 내 합법화를 목표로 제시했다. 데이비드 크롤리 주지사 당선인은 개혁을 지지하지만 일정에는 신중하며, 공화당 하원 지도부는 의료용 대마부터 시작하자는 입장이다. 아직 법안 번호나 발의는 없고 의제 표명 단계로, 100일 안에 합법화 표결이 이뤄질지는 불확실하다.",
+    "summaryEn": "Wisconsin's incoming Senate President Mark Spreitzer (D) said the Senate will look at regulating cannabis and hemp within the first 100 days of the 2027 session. Democrats won both chambers in the November midterms, and incoming leaders have said they want legalization in their first year in the majority. Gov.-elect David Crowley supports reform but has timeline questions, while the incoming Assembly GOP leader suggested starting with medical cannabis. No bill has been filed yet; this is an agenda statement and a legalization vote within 100 days is uncertain.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/marijuana-legalization-and-hemp-regulation-on-the-agenda-for-first-100-days-of-wisconsins-2027-session-new-senate-president-says/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 348,
+    "title": "유타주, 1월 1일부터 칸나비노이드 제품세 10%→5.3% 인하 — 판매세 면제 폐지로 소비자 부담은 오히려 증가",
+    "titleEn": "Utah cuts cannabinoid product tax from 10% to 5.3% on Jan. 1 — but repeal of sales tax exemption may raise consumer costs",
+    "summary": "유타주 SB 101(하원 66대1, 상원 26대0 통과)에 따라 CBD 등 칸나비노이드 제품 전용세가 1월 1일부터 10%에서 5.3%로 낮아진다. 대신 기존 판매세 면제가 폐지돼, 솔트레이크시티(판매세 8.45%) 기준 100달러 구매 시 총액이 110달러에서 113.75달러로 오른다. 소매업자 면허는 3년마다 50달러로 바뀌고 500달러 보증금 요건은 없어지며, 무면허 판매는 1,000달러 벌금과 경범죄 처벌 대상이 된다. 의료용 대마는 적용 대상이 아니며, 실제 가격 영향은 업체별 가격 정책에 따라 달라질 수 있다.",
+    "summaryEn": "Under Utah's SB 101 (passed 66-1 in the House and 26-0 in the Senate), the dedicated tax on cannabinoid products such as CBD falls from 10% to 5.3% on January 1. The sales tax exemption is repealed at the same time, so in Salt Lake City (8.45% sales tax) a $100 purchase rises from $110 to $113.75 in total. Retailer licenses change to $50 every three years, the $500 bond requirement ends, and unlicensed sales face a $1,000 fine and possible misdemeanor charges. Medical marijuana is excluded, and actual price effects will depend on retailers' pricing.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/utah-to-cut-tax-on-cannabinoid-products-nearly-in-half-january-1-but-consumers-could-pay-more/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 349,
+    "title": "사우스캐롤라이나 HB 3718 사전 발의 — 식당에서 1회 최대 100mg 헴프 THC 음식·음료 판매 허용 추진",
+    "titleEn": "South Carolina HB 3718 prefiled — would let restaurants serve hemp THC food and drinks up to 100 mg per serving",
+    "summary": "사우스캐롤라이나 하원의원 4명(공화 1·민주 3)이 12월 17일 21세 이상 대상 헴프 유래 칸나비노이드 규제 법안 HB 3718을 사전 발의했다. 식당·허가 업소가 1회 제공량당 최대 100mg THC의 음식·무알코올 음료를 판매할 수 있게 하며, 주류 면허 보유 업소는 연 250달러 추가 인증을 받으면 된다. 면허료는 제조 750달러·유통 500달러·소매 250달러이며 알코올과 THC를 한 음료에 섞는 것은 금지된다. 12월 10일 발의된 '1회 25mg 상한·소매세 5%' 법안과 경쟁 구도이며, 하원 법사위에 회부된 단계로 회기는 1월 12일 시작한다.",
+    "summaryEn": "Four South Carolina House members (one Republican, three Democrats) prefiled HB 3718 on December 17 to regulate hemp-derived cannabinoid products for adults 21+. It would let restaurants and licensed venues serve THC food and nonalcoholic drinks up to 100 mg per serving, with alcohol licensees adding a $250 annual endorsement. License fees would be $750 for manufacturers, $500 for distributors and $250 for retailers, and mixing alcohol and THC in one drink would be banned. It competes with a December 10 package including a 25 mg-per-serving cap and 5% retail tax; it has been referred to the House Judiciary Committee ahead of the January 12 session start.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/south-carolina-bill-hemp-thc/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 350,
+    "title": "미주리 대마 소규모사업 면허 당첨자 2명 \"미시간 업체에서 신청 대가 각 1만 달러 받아\" — '명의 대여' 의혹 소송",
+    "titleEn": "Two Missouri marijuana license winners say a Michigan firm paid them $10,000 each to apply, filings show",
+    "summary": "2023년 미주리 대마 마이크로비즈니스 면허 추첨에 당첨됐다가 2024년 3월 면허가 취소된 2개 업체 대표가, 미시간 업체 Canna Zoned MLS로부터 신청 대가로 각 1만 달러를 받았다고 증언 녹취에서 인정했다. 주 정부는 이들을 실소유자가 아닌 '명의 대여(straw owner)' 신청으로 보고 있으며, 2023년 추첨 신청 1,048건 중 104건이 같은 업체 대표를 연락처로 기재했다. 업체 측은 계약이 실제 체결되지 않았다며 행정심판위원회에 면허 복원을 청구했고, Canna Zoned 대표는 그런 계약에 서명한 적이 없다는 입장이다. 행정심판이 진행 중인 사안으로 결론은 나지 않았다.",
+    "summaryEn": "Owners of two businesses that won Missouri marijuana microbusiness licenses in 2023, revoked in March 2024, acknowledged in depositions receiving $10,000 each from Michigan company Canna Zoned MLS to apply. The state treats them as 'straw owner' applications; the same company's president was the contact on 104 of 1,048 applications in the 2023 lottery. The businesses argue the agreements were never executed and are seeking reinstatement before the Administrative Hearing Commission, while Canna Zoned's president has said he never signed such agreements. The administrative case is pending and undecided.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/missouri-marijuana-license-winners-were-paid-10000-each-by-out-of-state-company-to-apply-filings-in-legal-battle-show/",
+    "source": "Marijuana Moment (Missouri Independent)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 351,
+    "title": "플로리다 의료용 대마, 크리스마스 직전 주 판매 연중 최고 — THC 5억8,850만mg·꽃 18만7천 온스",
+    "titleEn": "Florida medical marijuana hits 2026 weekly sales highs before Christmas — 588.5 million mg THC, 187,107 oz flower",
+    "summary": "플로리다 의료용 대마청(OMMU) 집계에 따르면 12월 18~24일 일주일간 THC 5억8,853만mg(전주 대비 24.7%↑)과 흡연용 꽃 18만7,107온스(20.9%↑)가 판매돼 4/20 주간을 넘어 올해 주간 최고치를 기록했다. 연초 이후 누적은 꽃 약 2억1,657만g, 기타 THC 222억9천만mg으로 2025년보다 각각 약 10% 늘었다. 활성 환자는 94만8,244명, 판매점은 806곳이며 트룰리브가 해당 주 THC의 약 28%, 꽃의 35%를 차지했다. 연휴 직전 수요와 연방 헴프 THC 금지 2주 차가 겹쳐, 증가 원인을 금지 조치로 단정하기는 어렵다.",
+    "summaryEn": "Florida's Office of Medical Marijuana Use reported that from December 18 to 24 patients bought 588.5 million mg of THC (up 24.7% week over week) and 187,107 oz of smokable flower (up 20.9%), both 2026 weekly highs that beat the 4/20 week. Year-to-date totals reached about 216.6 million grams of flower and 22.29 billion mg of other THC, each about 10% above 2025. Active patients numbered 948,244 across 806 locations, with Trulieve dispensing about 28% of THC and 35% of flower that week. The week combined pre-holiday demand with the second week of the federal hemp THC ban, so the rise cannot be clearly attributed to the ban.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/florida-marijuana-2026/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+    "id": 352,
+    "title": "미네소타 대마관리청: 말기 환자 426명, 의료용 대마 4개월 내 구토 65%·불안 54% '의미 있는 개선' — 관찰 연구",
+    "titleEn": "Minnesota OCM: among 426 terminally ill patients, most report meaningful symptom relief within four months of medical cannabis use",
+    "summary": "미네소타 대마관리청(OCM)이 말기 환자 426명을 분석한 결과, 첫 구매 후 4개월 내 증상 강도가 30% 이상 줄어든 '임상적으로 의미 있는 개선' 비율은 구토 64.8%, 우울 57.1%, 수면장애 53.6%, 불안 53.5%, 식욕부진 52.6%, 메스꺼움 49.2%, 통증 34.2%였다. 분석 대상은 등록 시 중등도 이상 증상이 있던 환자이며, 흡입·젤리·알약·스프레이·팅크 등 다양한 제형이 쓰였다. 부작용은 대부분 경미했고(입마름 최다), 15명이 심한 부작용(주로 브레인 포그)을 보고했다. 환자 자가보고 관찰 연구로 대조군이 없어 인과관계는 확인되지 않는다.",
+    "summaryEn": "Minnesota's Office of Cannabis Management analyzed 426 terminally ill patients and found that the share reporting a clinically meaningful (30%+) drop in symptom severity within four months of first purchase was 64.8% for vomiting, 57.1% for depression, 53.6% for sleep problems, 53.5% for anxiety, 52.6% for appetite loss, 49.2% for nausea and 34.2% for pain. The analysis covered patients with moderate-to-severe symptoms at enrollment, using inhaled products, gummies, pills, sprays and tinctures. Side effects were mostly mild (dry mouth most common), and 15 patients reported severe effects, mainly brain fog. It is an observational, self-reported study without a control group, so causation is not established.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-29",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/study-terminally-ill-marijuana",
+    "source": "The Marijuana Herald / Minnesota OCM",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  },
+  {
+    "id": 353,
+    "title": "럿거스대, 레딧 '갱년기' 게시물 703건 분석 — 대마·CBD 사용 경험 70% 긍정적, 수면 개선 목적 최다",
+    "titleEn": "Rutgers analysis of 703 Reddit menopause posts: 70% describe positive cannabis/CBD experiences, mostly for sleep",
+    "summary": "럿거스대 연구진이 npj Women's Health에 발표한 연구에서 레딧 r/Menopause(회원 25만9천여 명)의 59개 스레드, 게시물·댓글 703건을 질적으로 분석했다. 대마·헴프·CBD 경험에 대한 글의 70.1%가 긍정적, 13.8%가 부정적이었으며, 증상을 언급한 573건 중 수면 51.3%, 기분·불안 22%, 통증 13.6%, 안면홍조 8.2% 순이었다. 제형은 식용·캡슐·분말이 62.3%, 오일·팅크가 19.6%였다. 비확률 표본의 온라인 게시물 분석이라 실제 사용률이나 효과를 추정할 수 없고, 봇이나 마케팅 글이 섞였을 가능성도 저자들이 인정했다.",
+    "summaryEn": "Rutgers researchers, publishing in npj Women's Health, qualitatively analyzed 703 posts and comments across 59 threads in Reddit's r/Menopause (259,000+ members). Of posts on cannabis, hemp or CBD, 70.1% were positive and 13.8% negative; among 573 posts naming a symptom, sleep led at 51.3%, followed by mood/anxiety 22%, pain 13.6% and hot flashes 8.2%. Edibles, capsules and powders accounted for 62.3% of delivery methods and oils/tinctures 19.6%. As a non-probability analysis of online posts, it cannot estimate prevalence or efficacy, and the authors note bots or marketers may be among posters.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-28",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/women-are-using-marijuana-hemp-and-cbd-to-manage-menopause-symptoms-like-sleep-problems-and-anxiety-with-most-describing-positive-experiences-study-shows/",
+    "source": "Marijuana Moment / npj Women's Health",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  },
+  {
+    "id": 354,
+    "title": "브라질 연구진, THC·CBD 고함량 대마 오일이 장 기생충 '지아르디아' 증식 억제 — 실험실 단계",
+    "titleEn": "Brazilian lab study: THC-rich and CBD-rich cannabis oils inhibit growth of intestinal parasite Giardia",
+    "summary": "브라질 오스왈두크루스연구소·리우데자네이루연방대 등 연구진은 Phytomedicine에 발표한 연구에서 THC 고함량 오일, CBD 고함량 오일, 합성 칸나비노이드 WIN 55,212-2가 모두 지아르디아 영양형의 증식을 농도 의존적으로 억제했다고 밝혔다. 50% 억제 농도(IC50)는 CBD 오일 7.23~9.17µg/mL, THC 오일 6.84~8.94µg/mL였고, 최고 농도(400µg/mL)에서도 인간 장세포의 50% 이상이 생존했다. 현미경 관찰에서 기생충 구조 손상이 확인됐고, WIN 55,212-2는 장세포 부착도 줄였다. 시험관 실험 결과로, 사람에서의 효과나 지아르디아증 치료의 안전성은 확인되지 않았다.",
+    "summaryEn": "Researchers from Brazil's Oswaldo Cruz Institute, the Federal University of Rio de Janeiro and others reported in Phytomedicine that a THC-rich oil, a CBD-rich oil and the synthetic cannabinoid WIN 55,212-2 all inhibited Giardia trophozoite growth in a concentration-dependent way. IC50 values were 7.23–9.17 µg/mL for the CBD oil and 6.84–8.94 µg/mL for the THC oil, while over 50% of human intestinal cells stayed viable even at 400 µg/mL. Microscopy showed structural damage to the parasites, and WIN 55,212-2 also reduced attachment to intestinal cells. These are in vitro results; effects and safety in humans with giardiasis are unknown.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-28",
+    "country": "브라질",
+    "link": "https://themarijuanaherald.com/2026/12/study-finds-thc-rich-and-cbd-rich-cannabis-oils-inhibit-growth-of-intestinal-parasite-giardia/",
+    "source": "The Marijuana Herald / Phytomedicine",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261230,
   ...ARTICLES_20261229,
   ...ARTICLES_20261228,
   ...ARTICLES_20261227,
