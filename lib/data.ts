@@ -5642,7 +5642,124 @@ const ARTICLES_20261230: Article[] = [
   }
 ];
 
+// ── 2026-12-31 업데이트 ──────────────────────────────────
+
+const ARTICLES_20261231: Article[] = [
+  {
+    "id": 355,
+    "title": "DEA 행정법판사, 정부의 재분류 권고 이의제기 기한 1월 27일로 20일 연장 — 최종 결정 2월 중순 이후로 밀릴 듯",
+    "titleEn": "DEA judge gives government 20 more days to object to rescheduling recommendation, pushing final decision to mid-February or later",
+    "summary": "DEA 수석 행정법판사 데릭 줄리어스가 비의료용 대마의 Schedule I 유지 권고에 대한 정부 측 이의서(exceptions) 제출 기한을 1월 7일에서 2027년 1월 27일로 20일 연장했다. SAM(Smart Approaches to Marijuana), 네브래스카·아이다호·인디애나주 등 반대 측 당사자들은 2월 17일까지 답변서를 낼 수 있다. 당사자 중 필립 드럼만 연장에 반대했고 나머지는 동의했다. 모든 서면이 제출된 뒤에야 기록이 테런스 콜 DEA 청장에게 넘어가므로 최종 결정은 빨라야 2월 중순으로 예상되며, 판사 권고 자체는 구속력이 없다.",
+    "summaryEn": "DEA Chief ALJ Derek Julius extended the government's deadline to file exceptions to his recommendation keeping non-medical marijuana in Schedule I from Jan. 7 to Jan. 27, 2027. Opposing parties including SAM and the states of Nebraska, Idaho and Indiana have until Feb. 17 to respond. Only Phillip Drum objected to the extension. The record goes to DEA Administrator Terrance Cole only after all filings are in, so a final decision is unlikely before mid-February, and the judge's recommendation is not binding.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-29",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/dea-judge-gives-trump-administration-more-time-to-object-to-his-marijuana-rescheduling-recommendation-potentially-delaying-final-decision/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      288
+    ]
+  },
+  {
+    "id": 356,
+    "title": "매사추세츠 의회 협상단, 보훈 대상자 '의사 추천 없이' 의료용 대마 등록 합의 — PTSD·만성통증·오피오이드 사용장애 적응증 추가",
+    "titleEn": "Massachusetts negotiators agree to let veterans get medical marijuana without a doctor's recommendation and add PTSD, chronic pain and OUD",
+    "summary": "매사추세츠 상·하원 협상위원회가 12월 28일 대규모 추경 예산안에 의료용 대마 확대 조항을 담은 타협안을 제출했다. 보훈부(VA) 진단을 받은 퇴역군인은 별도 의료인 인증 없이 대마통제위원회(CCC) 등록증을 받을 수 있게 된다. 현재 9개인 적응증 목록에 PTSD, 만성통증 유발 질환, 오피오이드 사용장애가 추가되며, 4월 서명된 대마 종합법 시행 예산 약 600만 달러도 포함됐다. 다만 양원 최종 표결과 힐리 주지사 서명이 남아 있다.",
+    "summaryEn": "Massachusetts House and Senate conference negotiators filed a compromise on Dec. 28 within a large supplemental budget that expands medical marijuana access. Veterans with a VA diagnosis of a debilitating condition could obtain a Cannabis Control Commission registration without a separate healthcare certification. PTSD, conditions causing chronic pain and opioid use disorder would join the current list of nine qualifying conditions, and the bill includes nearly $6 million to implement the omnibus cannabis law signed in April. Final votes in both chambers and Gov. Maura Healey's signature are still required.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-29",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veterans-get-medical-marijuana-without-a-doctors-recommendation-and-add-new-qualifying-conditions/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 357,
+    "title": "미시시피 보건부 'DEA 미등록만으로 의료용 대마 면허 조치 안 해' — DEA 적기 신청 명단엔 주내 38곳",
+    "titleEn": "Mississippi says lack of DEA registration alone won't trigger state action against medical marijuana licensees; 38 in-state firms on DEA timely-applicant list",
+    "summary": "마커스 데이븐포트 미시시피 보건부 의료용 대마 프로그램 국장은 면허 사업자들에게 보낸 서한에서 DEA 등록이 없다는 이유만으로 주 면허 조치를 하지는 않겠다고 밝혔다. 다만 DEA 등록 신청 여부에 대해서는 조언하지 않았다. DEA의 적기 신청자 명단에는 미시시피 업체 38곳(제조 27·판매점 6·유통 5)이 올라 있으며, 파스카굴라의 Kind Life Companies는 늦은 신청 탓에 판매를 중단하고 일부 인력을 감축했다. 연방 Schedule III 체계와 주 면허 제도의 충돌은 여전히 해소되지 않은 상태다.",
+    "summaryEn": "In a letter to licensees, Mississippi Medical Cannabis Program director Marcus Davenport said the health department will not take licensing action solely because a business lacks DEA registration, though it offered no advice on whether to apply. DEA's list of timely applicants includes 38 Mississippi entities (27 manufacturers, 6 dispensaries, 5 distributors), and Pascagoula's Kind Life Companies halted sales and cut jobs after a late application. The conflict between the federal Schedule III registration system and state licensing remains unresolved.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-29",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/lack-of-federal-dea-registration-wont-trigger-state-action-against-medical-marijuana-businesses-mississippi-officials-say/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 358,
+    "title": "뉴욕 브라이언 마허 의원, 지방 대마세 배분을 주 조세재정부가 직접 계산하는 법안 초안 공개 — 감사관 '불일치' 지적 후속",
+    "titleEn": "NY Assemblymember Brian Maher drafts bill to have state tax department calculate local marijuana tax shares after comptroller flagged discrepancies",
+    "summary": "뉴욕주 브라이언 마허 하원의원(공화)이 2027년 회기를 겨냥해 지방 대마세 배분액을 카운티 대신 주 조세재정부가 계산하도록 하는 법안 초안을 공개했다. 4% 지방세를 카운티 25%, 판매점 소재 기초지자체 75%로 나누는 구조는 유지된다. 이는 토머스 디나폴리 감사관이 판매 데이터와 세수가 자주 맞지 않는다고 지적한 데 따른 것으로, 지방정부는 2023년 이후 약 1억4,000만 달러를 받았다. 법안은 아직 정식 발의되지 않은 초안 단계다.",
+    "summaryEn": "New York Assemblymember Brian Maher (R) unveiled a draft bill for the 2027 session that would have the state Department of Taxation and Finance, rather than counties, calculate each municipality's share of local marijuana tax. The 4% local tax split of 25% to counties and 75% to host municipalities would remain. The move follows Comptroller Thomas DiNapoli's finding that sales data often did not match receipts; local governments have received nearly $140 million since 2023. The bill is still a draft and has not been formally filed.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-29",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/new-york-lawmakers-bill-aims-to-fix-local-marijuana-tax-payments-after-comptroller-warns-of-discrepancies-and-confusion/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      303
+    ]
+  },
+  {
+    "id": 359,
+    "title": "프랑스 의사·환자단체·전 보건장관 '의료용 대마 시행령 1월 공포하라' 르몽드 공동 호소 — 시범사업 환자 3,200명 중 400명만 남아",
+    "titleEn": "French doctors, patients and ex-health minister urge January publication of medical cannabis decrees; only about 400 of 3,200 pilot patients remain",
+    "summary": "올리비에 베랑 전 보건장관 등 의사·환자 대표·정치인들이 12월 29일 르몽드 기고를 통해 2023년 의료용 대마법의 미뤄진 시행 규정을 2027년 1월 중 공포하라고 요구했다. 시범사업은 2024년 3월 27일 이후 신규 환자를 받지 않았고 2024년 12월 31일 공식 종료돼, 당초 약 3,200명 중 약 400명만 과도기 규정으로 치료를 이어가고 있다. 정부 보고서 제출을 요구한 상원 수정안도 12월 18일 통과된 2027년 사회보장 예산에서 삭제됐다. 법적 근거 자체는 유지되지만 시행 일정은 여전히 정해지지 않았다.",
+    "summaryEn": "Doctors, patient representatives and politicians including former health minister Olivier Véran published an appeal in Le Monde on Dec. 29 demanding that overdue implementing rules for France's 2023 medical cannabis law be issued in January 2027. The pilot stopped admitting patients on March 27, 2024 and formally ended Dec. 31, 2024; only about 400 of roughly 3,200 enrolled patients remain under a transition rule. A Senate amendment requiring a government report was struck from the 2027 social security budget adopted Dec. 18. The legal framework remains, but no implementation date has been set.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-30",
+    "country": "프랑스",
+    "link": "https://hanfjournal.de/2026/12/30/frankreichs-cannabispatienten-warten-weiter-selbst-der-bericht-wurde-gestrichen/",
+    "source": "Hanf Journal (Le Monde 기고 인용)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 360,
+    "title": "하이타이드, 2026 회계연도 9개월 매출 5억5,640만 달러(29%↑)·순이익 전환 — 독일 자회사 레멕시안 점유율 약 11%",
+    "titleEn": "High Tide posts $556.4M nine-month revenue, up 29%, and swings to profit; German unit Remexian's share rises to about 11%",
+    "summary": "캐나다 대마 소매기업 하이타이드(Canna Cabana 운영)가 연말 결산 자료에서 2026 회계연도 첫 9개월 매출 5억5,640만 달러(29% 증가), 순이익 1,240만 달러(전년 470만 달러 손실)를 발표했다. Canna Cabana는 2026년 23개 매장을 늘려 캐나다 241곳이 됐다. 독일 의료용 대마 수입 자회사 레멕시안은 3분기 사상 최대인 10.2톤을 유통해 시장점유율이 약 6.5%에서 약 11%로 올랐다고 회사는 밝혔지만, 독일 도매가 하락이 실적을 압박하고 있다고 인정했다. 회사 자체 보도자료로 연간 감사 실적은 아니다.",
+    "summaryEn": "Canadian cannabis retailer High Tide (Canna Cabana) reported nine-month fiscal 2026 revenue of $556.4 million, up 29%, and net income of $12.4 million versus a $4.7 million loss a year earlier. Canna Cabana added 23 stores in 2026 to reach 241 in Canada. The company says German medical cannabis importer Remexian distributed a record 10.2 tonnes in Q3, lifting its share from about 6.5% to about 11%, while acknowledging German wholesale price compression. These are company-reported, unaudited figures from a press release.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-30",
+    "country": "캐나다",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/high-tide-recaps-key-milestones-110000513.html",
+    "source": "High Tide 보도자료 (PR Newswire/Yahoo Finance)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+    "id": 361,
+    "title": "휘트니 이코노믹스 '2027년 美 대마 매출 8% 성장' 전망 — 성숙 시장은 과잉공급·가격하락, Ayr는 Wana 인수 추진",
+    "titleEn": "Whitney Economics forecasts 8% U.S. cannabis sales growth in 2027 as mature markets face oversupply; Ayr plans Wana acquisition",
+    "summary": "MJBizDaily 연말 전망 기사에서 경제학자 보 휘트니는 2027년 미국 대마 매출 성장률을 9개월 전 예측(6%)보다 높은 8%로 제시했으며, 성장은 신흥 주에 집중되고 성숙 시장은 과잉공급과 가격 압축이 이어질 것으로 봤다. 그는 의료용 대마만 Schedule III로 옮긴 조치가 성인용 시장에 '실존적 위협'이라고 평가했다. Ayr Wellness CEO는 성인용 시장의 DEA 신청을 철회했고 Wana Brands 인수를 추진한다고 밝혔으며, 뉴욕 OCM은 재배 면허 수수료 절반 인하안을 검토 중이다. 업계 인사들의 전망·의견을 모은 기사로 8% 수치의 산출 방법은 공개되지 않았다.",
+    "summaryEn": "In an MJBizDaily year-end outlook, economist Beau Whitney forecast 8% U.S. cannabis sales growth in 2027, up from his 6% forecast nine months earlier, with growth concentrated in emerging states while mature markets face oversupply and price compression. He called rescheduling only medical cannabis to Schedule III an 'existential threat' to adult-use. Ayr Wellness's CEO said the company withdrew DEA applications in adult-use markets and plans to acquire Wana Brands, and New York's OCM is weighing halving cultivation license fees. The piece gathers forecasts and opinions; the methodology behind the 8% figure is not disclosed.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-30",
+    "country": "미국",
+    "link": "https://mjbizdaily.com/news/cannabis-heads-into-2027-with-growth-ahead-and-few-questions-settled/619800",
+    "source": "MJBizDaily",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20261231,
   ...ARTICLES_20261230,
   ...ARTICLES_20261229,
   ...ARTICLES_20261228,
