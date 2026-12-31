@@ -5758,7 +5758,106 @@ const ARTICLES_20261231: Article[] = [
   }
 ];
 
+// ── 2027-01-01 업데이트 ──────────────────────────────────
+
+const ARTICLES_20270101: Article[] = [
+  {
+    "id": 362,
+    "title": "매사추세츠 의회, 보훈 대상자 의료용 대마 등록 법안 최종 통과 — 하원 141대 0·상원 38대 2, 힐리 주지사 1월 8일까지 결정",
+    "titleEn": "Massachusetts legislature gives final approval to veterans' medical marijuana access, 141-0 and 38-2; Gov. Healey has until Jan. 8 to act",
+    "summary": "매사추세츠 하원(141대 0)과 상원(38대 2)이 보훈 대상자 의료용 대마 접근 확대 조항을 담은 추경 예산안을 통과시켜 모라 힐리 주지사에게 넘겼다. 보훈부(VA) 시설 이용 퇴역군인은 별도 주 인증 없이 VA 서류로 등록증을 받을 수 있고, PTSD·만성통증·오피오이드 사용장애가 적응증에 추가된다. 4월 서명된 대마 종합법 시행 예산 약 600만 달러도 포함됐다. 다만 주지사가 1월 8일까지 서명해야 법이 되며, 아직 시행 전이다.",
+    "summaryEn": "The Massachusetts House (141-0) and Senate (38-2) passed a supplemental budget bill that expands medical marijuana access for military veterans and sent it to Gov. Maura Healey. Veterans served by VA facilities could register using VA documentation without a separate state certification, and PTSD, chronic pain and opioid use disorder would become qualifying conditions. The bill also carries nearly $6 million to implement the omnibus cannabis law signed in April. It becomes law only if the governor signs it by Jan. 8 and is not yet in effect.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-30",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/military-veterans-could-get-medical-marijuana-without-a-doctors-recommendation-under-bill-on-massachusetts-governors-desk/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      356
+    ]
+  },
+  {
+    "id": 363,
+    "title": "WADA 2027 금지목록 1월 1일 발효 — 금지 대상 'THC와 THC 유사 합성 카나비노이드'로 축소, CBN·CBG 등은 허용",
+    "titleEn": "WADA's 2027 Prohibited List takes effect Jan. 1, narrowing the cannabinoid ban to THC and THC-mimicking synthetics",
+    "summary": "세계반도핑기구(WADA)의 2027년 금지목록이 1월 1일 발효되면서 카나비노이드 규정이 '모든 천연·합성 카나비노이드 금지'에서 'THC 및 델타-9 THC를 모방하는 반합성·합성 카나비노이드 금지'로 좁혀졌다. 영국반도핑기구(UKAD)는 CBN과 CBG가 2027년부터 금지 대상이 아니라고 밝혔고, 미국반도핑기구(USADA)도 비정신활성 천연 카나비노이드는 금지되지 않는다고 설명했다. CBD는 계속 예외지만 THC가 섞일 수 있다는 경고가 유지된다. 대마(THC)는 여전히 경기 기간 중 금지이며, WADA는 개별 미량 카나비노이드를 목록에 명시하지 않았다.",
+    "summaryEn": "The World Anti-Doping Agency's 2027 Prohibited List takes effect Jan. 1, narrowing the cannabinoid rule from banning all natural and synthetic cannabinoids to banning THC and semi-synthetic or synthetic cannabinoids that mimic delta-9 THC. UK Anti-Doping says CBN and CBG will no longer be prohibited in 2027, and USADA says other non-psychoactive natural cannabinoids are not banned. CBD stays exempt, with continued warnings that products may contain THC. Cannabis/THC remains banned in competition, and WADA does not name specific minor cannabinoids.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-30",
+    "country": "국제",
+    "link": "https://www.marijuanamoment.net/international-athletes-will-be-allowed-to-use-more-cannabis-compounds-than-just-cbd-but-thc-is-still-banned-under-new-anti-doping-list/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 364,
+    "title": "美 연방공무원 약물검사 개정안, 의료용 대마 Schedule III 재분류 반영 안 해 — 환자단체 의견 제출, 61건 접수",
+    "titleEn": "Proposed federal worker drug testing rules ignore medical marijuana's Schedule III move, patient advocates tell SAMHSA",
+    "summary": "미국 약물남용정신건강청(SAMHSA)이 10월 내놓은 연방 직장 약물검사 지침 개정안(소변·타액 2건)에 대한 의견수렴이 12월 28일 마감됐다. 개정안은 'Schedule I 물질에 대한 의사 추천은 양성 결과의 정당한 의학적 사유가 아니다'라는 문구를 유지했으나, 4월 Schedule III로 옮겨진 주 면허 의료용 대마에 대해서는 언급이 없다. 규제 포털에는 총 61건이 접수됐고, 아이오와 의료대마환자모임 등이 재분류 반영을 요구했다. SAMHSA는 새 지침이 없으며 검토 기간 중 기존 지침이 유지된다고 밝혔다.",
+    "summaryEn": "Public comment closed Dec. 28 on SAMHSA's two proposed revisions (urine and oral fluid) to the federal workplace drug testing guidelines, published in October. The proposals keep language that a physician's recommendation for a Schedule I substance is not a legitimate medical explanation for a positive test, but say nothing about state-licensed medical marijuana moved to Schedule III in April. Regulations.gov shows 61 submissions, including from Iowa Patients for Medical Marijuana urging the agency to account for rescheduling. SAMHSA says there is no new guidance and existing rules stay in effect during review.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-30",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/new-federal-worker-drug-testing-rules-should-account-for-medical-marijuanas-rescheduling-patient-advocates-tell-trump-officials/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 365,
+    "title": "美 법무부, DEA 의료용 대마 공급망 제한 행정기록 법원 제출 — 경제·환자 접근성 분석 목록에 없어",
+    "titleEn": "DEA's certified record for medical marijuana supply chain limits lists no economic or patient-access analyses",
+    "summary": "미국 법무부가 12월 30일 D.C. 연방항소법원에 DEA의 10월 30일 의료용 대마 지침에 대한 행정기록 색인(4쪽)을 제출했다. 색인에는 적기 신청자 안내문, 4월 28일 재분류 명령, 1961년 단일협약, 6개 주 검사 규정 등이 올라 있으나 경제 영향 평가·환자 접근성 연구·업계 협의 기록은 없다. 이 지침은 재분류 후 60일 내 신청한 약 7,100개 사업자의 거래 상대를 연방 등록 사업자나 다른 적기 신청자로 제한하며, 유타에서는 12개 생산자 중 7곳이 적기 신청자가 아닌 것으로 알려졌다. 다만 기록에 없다는 것이 DEA가 해당 문제를 검토하지 않았다는 증거는 아니며, 4건 병합 소송의 본안 판단은 아직이다.",
+    "summaryEn": "On Dec. 30 the Justice Department filed with the D.C. Circuit a four-page certified index of the DEA's administrative record for its Oct. 30 medical marijuana guidance. It lists the timely-applicant document, the April 28 rescheduling order, the 1961 Single Convention and testing rules from six states, but no economic impact assessments, patient access studies or industry consultations. The guidance limits the roughly 7,100 businesses that applied within 60 days of rescheduling to dealing with registered or other timely applicants; in Utah, 7 of 12 licensed producers reportedly did not qualify. The absence does not prove DEA ignored those issues, and the four consolidated challenges have not been decided on the merits.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-30",
+    "country": "미국",
+    "link": "https://themarijuanaherald.com/2026/12/dea-marijuana-restrictions/",
+    "source": "The Marijuana Herald",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 366,
+    "title": "뉴햄프셔 HB 262, 소지 한도·판매 제도 없는 대마 합법화 추진 — 1월 6일 정식 상정, 에이요트 주지사는 반대",
+    "titleEn": "New Hampshire HB 262 would legalize marijuana with no possession limits or regulated sales",
+    "summary": "뉴햄프셔 민주당 앨리산드라 머레이 하원의원이 대마를 주 규제약물 목록에서 삭제하는 HB 262를 제출했다. 소지·재배 한도가 없고 면허·검사·과세 제도도 만들지 않으며, 과거 대마 전과 말소와 주·지방 경찰의 연방 대마법 집행 금지를 담았다. 1월 6일 정식 상정 후 하원 형사사법위원회로 회부될 예정이며, 통과 시 2028년 1월 1일 시행된다. 다만 켈리 에이요트 주지사(공화)가 합법화에 반대하고 민주당이 상원에서 거부권 무력화 의석을 확보하지 못해 실제 입법 가능성은 불투명하다.",
+    "summaryEn": "New Hampshire Rep. Alissandra Murray (D) filed HB 262 to remove cannabis from the state's controlled drug list. It sets no possession or home-grow limits, creates no licensing, testing or tax system, annuls past convictions and bars state and local police from enforcing federal prohibition. It is due for formal introduction on Jan. 6 and referral to the House Criminal Justice and Public Safety Committee, with a Jan. 1, 2028 effective date if enacted. Gov. Kelly Ayotte (R) opposes legalization and Democrats lack a veto-proof Senate majority, so its prospects are uncertain.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-30",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/marijuana-would-be-legalized-without-possession-limits-or-regulated-sales-under-new-hampshire-bill/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80"
+  },
+  {
+    "id": 367,
+    "title": "스위스 합법 대마 시범사업 꽃 가격, 불법시장과 대등 — 149개 제품 분석, 해시시는 THC 20% 상한에 경쟁력 열세",
+    "titleEn": "Legal Swiss pilot-program cannabis flower is price-competitive with the illicit market, analysis of 149 products finds",
+    "summary": "가격 분석 서비스 Cannamonitor가 스위스 합법 대마 시범사업의 149개 제품을 불법시장 및 네덜란드 실험과 비교한 결과, 합법 꽃(flower) 가격은 길거리 가격과 비슷한 수준으로 나타났다. 반면 시범사업 제품은 THC 20% 상한이 적용돼 평균 THC 약 30%인 불법 해시시보다 그램당 가격 경쟁력이 떨어졌다. 2023년 시작된 로잔 'Cann-L' 사업은 시 추산 소비량의 약 20%를 차지하며 암시장 매출을 약 200만 스위스프랑 줄였다고 시 당국이 밝혔다. 다만 업계 콘퍼런스 블로그가 요약한 자료로, 세부 분석 방법은 공개되지 않았다.",
+    "summaryEn": "A Cannamonitor price analysis of 149 products in Switzerland's legal cannabis pilots, compared with the illicit market and the Dutch experiment, found legal flower roughly matches street prices. Pilot hash, capped at 20% THC, is less competitive per gram than illicit hash averaging about 30% THC. Lausanne officials say the Cann-L pilot, opened in 2023, covers about 20% of estimated local consumption and has cost the black market about CHF 2 million in revenue. The figures come from a trade-conference blog summary, and detailed methodology was not published.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-30",
+    "country": "스위스",
+    "link": "https://internationalcbc.com/legal-swiss-cannabis-flower-is-competitive-with-unregulated-sources/",
+    "source": "International Cannabis Business Conference (Cannamonitor·RTS 인용)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20270101,
   ...ARTICLES_20261231,
   ...ARTICLES_20261230,
   ...ARTICLES_20261229,
