@@ -5856,7 +5856,196 @@ const ARTICLES_20270101: Article[] = [
   }
 ];
 
+// ── 2027-01-02 업데이트 ──────────────────────────────────
+
+const ARTICLES_20270102: Article[] = [
+  {
+    "id": 368,
+    "title": "사우스캐롤라이나 법무장관 '연방 재분류 따라 의료용 대마 재분류 의무' — 보건부, 다음 주 스케줄 변경 명령·1980년 환자 접근법 시행 착수",
+    "titleEn": "South Carolina AG says federal rescheduling obliges state to reschedule medical marijuana; health department to issue order next week and implement 1980 patient access law",
+    "summary": "사우스캐롤라이나 법무장관실(차기 주지사 앨런 윌슨)은 12월 31일 톰 데이비스 상원의원 요청에 따른 의견서에서 주 공중보건부(DPH)가 연방 의료용 대마 재분류를 '거부할 재량이 없다'고 밝혔다. 주법상 DPH는 연방 관보 게재 후 30일 안에 연방 조치를 따라야 하며, 이 기한은 2026년 5월에 이미 지났다. DPH는 같은 날 연방 재분류를 반영한 스케줄 변경 명령을 '다음 주 초' 발령하고, 암·녹내장 환자 대상 1980년 '통제물질 치료연구법' 시행을 위해 환자자격심사 자문위원회 구성과 규정 작성 공고를 준비하겠다고 밝혔다. 다만 환자가 실제로 대마를 구할 수 있는 시점은 제시되지 않았고, 대상은 의료용에 한정되며 D.C. 순회항소법원의 재분류 소송 결과에 따라 달라질 수 있다.",
+    "summaryEn": "In a Dec. 31 opinion requested by Sen. Tom Davis, the office of South Carolina Attorney General (and governor-elect) Alan Wilson said the Department of Public Health has 'no discretion to refuse' to mirror federal medical marijuana rescheduling; state law required action within 30 days of Federal Register publication, a deadline that passed in May 2026. DPH told Marijuana Moment the same day it is drafting a scheduling order to be issued 'early next week' and will move to implement the 1980 Controlled Substances Therapeutic Research Act for cancer and glaucoma patients by forming a review board and preparing regulations. DPH gave no date for when patients could obtain cannabis; the scope is limited to medical marijuana and could be affected by the pending D.C. Circuit challenge to rescheduling.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-31",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/south-carolina-will-reschedule-medical-marijuana-next-week-and-move-to-implement-decades-old-patient-access-law-health-officials-tell-marijuana-moment/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      271,
+      349
+    ]
+  },
+  {
+    "id": 369,
+    "title": "美 법무부·재분류 반대측, 의료용 대마 Schedule III 소송 답변기한 1월 27일로 연기 요청 — DEA 공급망 소송과 같은 날 구두변론 제안",
+    "titleEn": "DOJ and rescheduling opponents seek to delay brief in medical marijuana Schedule III lawsuit to Jan. 27, propose same-day arguments with DEA supply-chain case",
+    "summary": "미국 법무부와 재분류 반대측은 12월 31일 D.C. 순회항소법원에 공동 신청서를 내고, 토드 블랜치 법무장관의 4월 '주 허가 의료용 대마 Schedule III 이동' 명령에 대한 소송의 정부 답변서 기한을 1월 13일에서 1월 27일로 미뤄 달라고 요청했다. 양측은 Standard Wellness Utah 등 의료용 대마 기업이 DEA 공급망 지침에 제기한 소송과 같은 날 신속 구두변론을 열어 달라고도 요청했다. 제안 일정에 따르면 원고 재답변은 2월 19일, 최종 서면은 2월 26일까지다. 법원은 9월 재분류 효력 정지 요청을 기각했으며, 두 사건 모두 아직 변론 기일이 잡히지 않았고 일정 변경은 법원 승인이 필요하다.",
+    "summaryEn": "In a joint motion filed Dec. 31 in the D.C. Circuit, the Justice Department and rescheduling opponents asked to push the government's response brief in the challenge to Attorney General Todd Blanche's April order moving state-licensed medical marijuana to Schedule III from Jan. 13 to Jan. 27, and to hold expedited oral argument on the same day as medical cannabis companies' case against DEA supply-chain guidance. Under the proposal, challengers' reply would be due Feb. 19 and final briefs Feb. 26. The court denied a bid to block rescheduling in September; neither case has an argument date yet, and the schedule change requires court approval.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-31",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/feds-and-marijuana-opponents-seek-delay-in-rescheduling-lawsuit-with-arguments-on-same-day-as-medical-cannabis-companies-case-against-dea/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      355,
+      288
+    ]
+  },
+  {
+    "id": 370,
+    "title": "헴프 업계 '백악관이 소송 보류 요청했다' — 법무부 '제소 늦었다' 반박 속 연방 THC 금지 가처분 심리, 정부 답변 1월 20일",
+    "titleEn": "Hemp businesses say White House asked them to hold off suing over THC ban, after DOJ faults them for filing late; government response due Jan. 20",
+    "summary": "연방 헴프 THC 금지(용기당 총 THC 0.4mg 상한)에 맞서 텍사스 러벅 연방지법에 소송을 낸 Smoke Scene Express 등 원고들은 12월 31일 서면에서 '정치 절차가 끝날 때까지 제소를 미뤄 달라는 백악관(West Wing) 요청을 따랐다'고 밝혔다. 이는 법무부가 12월 30일 9쪽 서면에서 금지 시행 이틀 전 제소한 업계가 '변명만 내놓는다'고 지적한 데 대한 반박이며, 누가 요청했는지는 적시되지 않았다. 제임스 웨슬리 헨드릭스 판사는 앞서 시행 직전 차단 요청을 기각했지만, FDA가 2월 기한을 넘긴 칸나비노이드 목록 미발표 관련 행정절차법(APA) 청구는 승산이 있을 수 있다고 시사했다. 가처분에 대한 정부 답변은 1월 20일, 원고 재답변은 2월 1일까지로 금지는 그대로 시행 중이다.",
+    "summaryEn": "Plaintiffs led by Lubbock retailer Smoke Scene Express, challenging the federal hemp THC ban (0.4 mg total THC per container) in the Northern District of Texas, said in a Dec. 31 filing that they had 'acceded to a West Wing request to hold any filing until the end of the political process.' It responded to a nine-page DOJ brief filed Dec. 30 saying the businesses 'offer only excuses' for suing two days before the ban took effect; the filing does not name who made the request. Judge James Wesley Hendrix earlier rejected the last-minute bid to block the ban but signaled an APA claim over FDA's overdue cannabinoid lists could succeed. The government's preliminary-injunction response is due Jan. 20 and plaintiffs' reply Feb. 1; the ban remains in force.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-31",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/white-house-asked-hemp-industry-to-hold-off-on-suing-over-thc-product-ban-businesses-say-after-doj-faults-them-for-filing-too-late/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      343
+    ]
+  },
+  {
+    "id": 371,
+    "title": "휘트머 미시간 주지사, 대마 표준검사실 법안 SB 704 서명 — 공법 176호 즉시 발효, 280만 달러 들여 지은 주정부 검사실 가동 근거",
+    "titleEn": "Michigan Gov. Whitmer signs SB 704 reference-lab bill into law with immediate effect, letting state audit private cannabis labs",
+    "summary": "그레천 휘트머 미시간 주지사는 12월 29일 샘 싱 상원의원이 발의한 SB 704에 서명했으며, 법안은 2026년 공법 176호로 즉시 발효됐다. 이 법은 주 대마규제청(CRA)이 대마를 소지·검사할 수 있는 주정부 표준검사실을 운영하도록 허용해, 민간 검사소 17곳의 THC 함량 부풀리기 등을 감사할 근거를 마련했다. CRA는 그간 시료를 다룰 법적 권한이 없어 2024 회계연도 예산 280만 달러로 완공·인력 배치까지 마친 검사실을 가동하지 못했다. 법안은 2018년 합법화 주민발의를 개정하는 만큼 양원 4분의 3 찬성이 필요했으며 상원 34대 1, 하원 92대 8로 통과됐고, 실제 감사 절차와 운영 일정은 CRA가 정해야 한다.",
+    "summaryEn": "Michigan Gov. Gretchen Whitmer signed Sen. Sam Singh's SB 704 on Dec. 29; it was filed as Public Act 176 of 2026 with immediate effect. The law lets the Cannabis Regulatory Agency run a state reference lab that can possess and test marijuana, giving it a basis to audit the state's 17 licensed private labs and combat THC potency inflation. The CRA previously lacked statutory authority to handle samples, leaving a finished, staffed lab built with $2.8 million in FY2024 funds idle. Because it amends the 2018 voter-approved law, it needed three-fourths support and passed the Senate 34-1 and House 92-8; the CRA still has to set out how audits will run.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2026-12-29",
+    "country": "미국",
+    "link": "https://www.marijuanamoment.net/michigan-governor-signs-marijuana-testing-bill-to-let-officials-audit-private-labs-and-combat-thc-potency-inflation/",
+    "source": "Marijuana Moment",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      345,
+      272,
+      333
+    ]
+  },
+  {
+    "id": 372,
+    "title": "태국, 1월 1일 대마 수출 실시간 전자신고 시스템 가동 — 누적 수출 423톤·44억6천만 바트, 밀수 최대 징역 10년 경고",
+    "titleEn": "Thailand launches real-time digital cannabis export system on Jan. 1; cumulative exports reach 423 tonnes worth 4.458 billion baht",
+    "summary": "태국 보건부 산하 전통·대체의학국(DTAM)이 구축한 대마 수출 실시간 온라인 신고 시스템이 2027년 1월 1일부터 가동됐다. 허가 기록을 국가단일창구(National Single Window)와 관세청에 연결해, 평균 5~7일 걸리던 종이 기반 승인 절차를 대체한다. 정부 발표에 따르면 태국은 지금까지 통제 대마 원료 누적 423톤, 44억5,800만 바트어치를 34개국에 수출했다. 정부는 통관 없이 반출하는 밀수에 최대 징역 10년, kg당 3만 바트 벌금과 몰수를 경고했으며, 면허를 3년으로 제한하는 대마 통제 법안은 내각 승인과 법제처 검토를 거쳐 아직 의회 심의를 기다리고 있다.",
+    "summaryEn": "A real-time online cannabis export notification system built by Thailand's Department of Thai Traditional and Alternative Medicine took effect on Jan. 1, 2027, linking permit records to the National Single Window and Customs and replacing a paper process that took five to seven days on average. Official figures put cumulative exports of controlled cannabis at 423 tonnes worth 4.458 billion baht to 34 countries. The government warned smuggling without customs formalities carries up to 10 years in prison, a 30,000-baht-per-kg fine and confiscation. A draft Cannabis Control Bill limiting licences to three years has passed Cabinet and Council of State review but still awaits parliament.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2027-01-01",
+    "country": "태국",
+    "link": "https://www.nationthailand.com/news/policy/40075299",
+    "source": "The Nation Thailand",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      204,
+      155
+    ]
+  },
+  {
+    "id": 373,
+    "title": "EU, 1월 1일부터 헴프 잎차 THC 첫 상한 적용 — 건조 잎 kg당 40mg, 우려낸 차 kg당 0.02mg (규정 2026/1828)",
+    "titleEn": "EU's first THC limit for hemp leaf tea applies from Jan. 1 — 40 mg/kg in dried leaves, 0.02 mg/kg in brewed infusion",
+    "summary": "EU 규정(EU) 2026/1828에 따라 2027년 1월 1일부터 헴프 잎차에 대한 첫 THC 최대 허용치가 적용된다고 독일 Hanf-Magazin이 정리했다. 건조 헴프 잎은 kg당 델타-9-THC 환산 40mg, 마실 수 있게 우려낸 차는 kg당 0.02mg이 상한이며, THC와 THCA를 합산하되 THCA에는 0.877의 환산계수를 적용한다. 같은 기사는 헴프 꽃·잎 전체를 농산물로 규율하는 EU 농산물시장 규정 개정이 2027년 트릴로그(3자 협상) 단계로 넘어가고, 이탈리아 헌법재판소가 2월 9일 헴프 꽃 금지 조항을 심리한다고 전했다. 본 기사는 규정 시행 정리 보도로, 회원국별 단속·검사 방식은 별도로 확인이 필요하다.",
+    "summaryEn": "Under Regulation (EU) 2026/1828, the EU's first maximum THC level for hemp leaf tea applies from Jan. 1, 2027, Germany's Hanf-Magazin reported: 40 mg of delta-9-THC equivalents per kg of dried leaves and 0.02 mg/kg in the ready-to-drink infusion, summing THC and THCA with THCA weighted by 0.877. The same overview notes the EU agricultural market reform treating all hemp plant parts, including flowers and leaves, as agricultural products moves to trilogue in 2027, and Italy's Constitutional Court hears the hemp flower ban on Feb. 9. This is a regulatory overview; how member states will enforce and test remains to be seen.",
+    "category": "policy",
+    "categoryLabel": "정책·규제",
+    "date": "2027-01-01",
+    "country": "EU",
+    "link": "https://www.hanf-magazin.com/recht/rechtslage-deutschland/cannabis-2027-fristen-verfahren-offene-entscheidungen/",
+    "source": "Hanf-Magazin",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80",
+    "relatedArticleIds": [
+      219,
+      267
+    ]
+  },
+  {
+    "id": 374,
+    "title": "빌리지팜스, 美 CBD 자회사 BHB 1월 말 폐업 — 연방 헴프 THC 금지 여파, 분기 매출 270만 달러",
+    "titleEn": "Village Farms to wind down US CBD subsidiary Balanced Health Botanicals by end of January after federal hemp ban",
+    "summary": "캐나다·미국 상장사 빌리지팜스 인터내셔널은 12월 31일 미국 CBD 자회사 Balanced Health Botanicals(BHB)를 2027년 1월 말까지 정리한다고 발표했다. 회사는 12월 11일 시행된 연방 헴프 금지(완제품 용기당 총 THC 0.4mg 상한)로 원료 관련 규제 위험이 커졌고, 나스닥 상장사라는 점도 고려했다고 밝혔다. BHB는 2015년 덴버에서 설립돼 2021년 인수됐으며 CBDistilleryRx·BOTA 브랜드로 500만 개 이상 제품을 유통했으나, 최근 분기 순매출은 약 270만 달러로 수년간 감소해 손익분기 수준이었다. 회사는 폐업이 향후 실적에 큰 영향을 주지 않을 것이라고 밝혔으며, 미량 THC를 포함한 풀스펙트럼 CBD 제품 전반이 금지 영향권에 있다는 점에서 업계 파장은 지켜봐야 한다.",
+    "summaryEn": "Village Farms International said Dec. 31 it will close its US CBD subsidiary Balanced Health Botanicals by the end of January 2027, citing compliance risks for raw materials under the federal hemp ban that took effect Dec. 11 (0.4 mg total THC per finished container) and its Nasdaq listing. Founded in Denver in 2015 and acquired in 2021, BHB sold more than 5 million products under brands such as CBDistilleryRx and BOTA, but had about $2.7 million in net sales in its latest quarter after years of decline, roughly break-even. The company says the closure will not significantly affect results; the wider impact on full-spectrum CBD makers remains to be seen.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-31",
+    "country": "미국",
+    "link": "https://stratcann.com/news/village-farms-winds-down-us-subsidiary-balanced-health-botanicals-following-federal-hemp-ban/",
+    "source": "StratCann",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    "relatedArticleIds": [
+      370
+    ]
+  },
+  {
+    "id": 375,
+    "title": "캐나다 보건부, 2026년 대마 면허 64건 신규 발급·90건 취소·만료 — 연방 면허 893건으로 4년 연속 감소",
+    "titleEn": "Health Canada issued 64 new cannabis licences in 2026 while 90 were revoked or expired; total falls to 893",
+    "summary": "StratCann이 정리한 캐나다 보건부 자료에 따르면 2026년 신규 연방 대마 면허는 64건, 취소·만료는 90건(보유자 자진 취소 68건, 장관 취소 16건, 만료 6건)이었다. 신규 면허의 78%(50건)가 마이크로 재배·가공 면허였고, 지역별로는 브리티시컬럼비아 29건(45%), 온타리오 17건, 퀘벡 10건 순이었다. 12월 31일 기준 연방 면허는 정지 11건을 포함해 893건으로, 2023년 952건 정점 이후 매년 줄고 있다. 2026년 면허 정지는 33건으로 이 중 15건이 해제됐으며, 면허 수 감소가 곧 생산량 감소를 뜻하지는 않는다.",
+    "summaryEn": "Health Canada issued 64 new federal cannabis licences in 2026, while 90 were revoked or expired (68 by holders, 16 by the Minister, 6 expired), according to StratCann's review of the data. Micro cultivation or processing licences made up 78% (50) of new licences; British Columbia led with 29 (45%), followed by Ontario with 17 and Quebec with 10. As of Dec. 31 there were 893 federal licences, including 11 suspended, down every year since a 2023 peak of 952. There were 33 suspensions in 2026, 15 of them lifted; fewer licences does not necessarily mean lower output.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2027-01-01",
+    "country": "캐나다",
+    "link": "https://stratcann.com/news/health-canada-issues-64-new-cannabis-licences-in-2026/",
+    "source": "StratCann",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80"
+  },
+  {
+    "id": 376,
+    "title": "퀘벡 주영 대마 판매처 SQDC 온라인몰, 외부 IT업체 보안사고로 12월 27일부터 중단 — 매장 114곳은 정상 영업",
+    "titleEn": "Quebec's SQDC cannabis website down since Dec. 27 after cybersecurity incident at outside tech provider; 114 stores stay open",
+    "summary": "퀘벡주 독점 대마 판매기관 SQDC의 웹사이트(sqdc.ca)와 온라인 주문이 외부 기술 공급업체의 사이버보안 사고로 12월 27일부터 중단됐다. SQDC는 12월 30일 페이스북을 통해 사고를 확인하며 자체 시스템은 영향을 받지 않았다고 밝혔다. 오프라인 매장 114곳은 계속 운영되며, 12월 31일 단축 영업·1월 1일 휴무 후 1월 2일부터 정상 영업한다. 최근 분기 기준 온라인 판매 비중은 SQDC 전체 매출의 4%로, 복구 시점과 고객 정보 유출 여부는 아직 공개되지 않았다.",
+    "summaryEn": "The website and online ordering of Quebec's government cannabis retailer SQDC have been down since Dec. 27 because of a cybersecurity incident at an external technology provider. SQDC confirmed the incident in a Dec. 30 Facebook post and said its own systems were not affected. All 114 stores remain open, with reduced hours on Dec. 31, closed Jan. 1 and regular hours from Jan. 2. Online sales were 4% of SQDC sales in the latest reported quarter; no restoration date or statement on customer data has been given.",
+    "category": "global",
+    "categoryLabel": "글로벌",
+    "date": "2026-12-30",
+    "country": "캐나다",
+    "link": "https://stratcann.com/news/quebecs-cannabis-website-down-due-to-cybersecurity-incident/",
+    "source": "StratCann",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+    "relatedArticleIds": [
+      221
+    ]
+  },
+  {
+    "id": 377,
+    "title": "말기 치매 환자 초조 증상에 THC·CBD 병용 — 호스피스 대상 120명 무작위 2상 시험 'LiBBY' 초록 공개, 결과는 미발표",
+    "titleEn": "LiBBY phase 2 trial of oral THC/CBD for agitation in 120 hospice-eligible dementia patients — abstract published, results not yet reported",
+    "summary": "조지타운대와 사우스캐롤라이나 의대(MUSC) 연구진은 12월 30일 학술지 Innovation in Aging 부록에 말기 알츠하이머·치매 환자의 초조(agitation)에 경구 THC·CBD 병용제(T2:C100)를 시험한 다기관 무작위 이중맹검 위약대조 2상 시험 'LiBBY' 초록을 게재했다. 호스피스 대상 환자 120명(평균 80.5세, 여성 66명)이 참여했으며 2025년 11월 모집을 마치고 2026년 2월 이중맹검 단계가 종료됐다. 1차 가설은 2주째 코헨-맨스필드 초조척도(CMAI) 감소와 12주 유지이며, 전반적 기능 개선과 호스피스 약물 사용 감소도 평가한다. 학회 초록으로 효능·안전성 결과는 아직 공개되지 않았고 동료심사 논문도 아니다.",
+    "summaryEn": "Researchers at Georgetown University and the Medical University of South Carolina published a Dec. 30 abstract in an Innovation in Aging supplement describing LiBBY, a multicenter randomized, double-blind, placebo-controlled phase 2 trial of an oral THC/CBD combination (T2:C100) for agitation in late-stage Alzheimer's and other dementias. It enrolled 120 hospice-eligible patients (mean age 80.5, 66 women); recruitment ended in November 2025 and the double-blind phase in February 2026. The primary hypothesis is reduced Cohen-Mansfield Agitation Inventory scores at two weeks sustained to 12 weeks, with global function and hospice medication use also assessed. It is a conference abstract: efficacy and safety results have not yet been reported.",
+    "category": "rnd",
+    "categoryLabel": "R&D·기술",
+    "date": "2026-12-30",
+    "country": "미국",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13922464/",
+    "source": "Innovation in Aging (PMC)",
+    "featured": false,
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+    "relatedArticleIds": [
+      278
+    ]
+  }
+];
+
 export const ARTICLES: Article[] = [
+  ...ARTICLES_20270102,
   ...ARTICLES_20270101,
   ...ARTICLES_20261231,
   ...ARTICLES_20261230,
